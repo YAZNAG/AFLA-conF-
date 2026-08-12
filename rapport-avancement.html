@@ -1,0 +1,438 @@
+<title>IGOUTECH — Rapport d'avancement</title>
+<style>
+  :root{
+    --ground:#f4f6f8; --surface:#ffffff; --surface-2:#fbfcfd;
+    --ink:#10151c; --muted:#5b6672; --faint:#8a94a0;
+    --line:#e3e8ee; --line-2:#eef1f5;
+    --accent:#0f766e; --accent-soft:#d7efec;
+    --ok:#15803d; --ok-bg:#e4f4e9;
+    --warn:#b45309; --warn-bg:#fbeddb;
+    --todo:#64748b; --todo-bg:#eef1f4;
+    --track:#e9edf2;
+    --shadow:0 1px 2px rgba(16,21,28,.05),0 6px 18px rgba(16,21,28,.05);
+    --radius:14px;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"SFMono-Regular","Cascadia Code","Consolas",monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --ground:#0c1015; --surface:#141a22; --surface-2:#111721;
+      --ink:#e7edf4; --muted:#9aa6b3; --faint:#6b7684;
+      --line:#232c38; --line-2:#1b232d;
+      --accent:#2dd4bf; --accent-soft:#123433;
+      --ok:#43c874; --ok-bg:#13291c;
+      --warn:#e0a44b; --warn-bg:#2c2113;
+      --todo:#8a97a5; --todo-bg:#1c242e;
+      --track:#222b36;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="light"]{
+    --ground:#f4f6f8; --surface:#ffffff; --surface-2:#fbfcfd;
+    --ink:#10151c; --muted:#5b6672; --faint:#8a94a0;
+    --line:#e3e8ee; --line-2:#eef1f5;
+    --accent:#0f766e; --accent-soft:#d7efec;
+    --ok:#15803d; --ok-bg:#e4f4e9; --warn:#b45309; --warn-bg:#fbeddb;
+    --todo:#64748b; --todo-bg:#eef1f4; --track:#e9edf2;
+    --shadow:0 1px 2px rgba(16,21,28,.05),0 6px 18px rgba(16,21,28,.05);
+  }
+  :root[data-theme="dark"]{
+    --ground:#0c1015; --surface:#141a22; --surface-2:#111721;
+    --ink:#e7edf4; --muted:#9aa6b3; --faint:#6b7684;
+    --line:#232c38; --line-2:#1b232d;
+    --accent:#2dd4bf; --accent-soft:#123433;
+    --ok:#43c874; --ok-bg:#13291c; --warn:#e0a44b; --warn-bg:#2c2113;
+    --todo:#8a97a5; --todo-bg:#1c242e; --track:#222b36;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+    line-height:1.5;-webkit-font-smoothing:antialiased;font-size:15px}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 24px 80px}
+  .tnum{font-variant-numeric:tabular-nums}
+  code,.mono{font-family:var(--mono);font-size:.86em}
+  h1,h2,h3{text-wrap:balance;margin:0}
+  a{color:var(--accent)}
+
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .head h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:.35em 0 .3em;font-weight:700}
+  .head p.sub{color:var(--muted);max-width:62ch;margin:0}
+  .meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--faint)}
+  .meta b{color:var(--muted);font-weight:600}
+
+  .hero{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:26px 28px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+  .ring{--p:55;width:132px;height:132px;border-radius:50%;flex:none;
+    background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--track) 0);
+    display:grid;place-items:center;position:relative}
+  .ring::before{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--surface)}
+  .ring .val{position:relative;text-align:center}
+  .ring .val .n{font-size:30px;font-weight:700;letter-spacing:-.02em}
+  .ring .val .l{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .hero .txt h2{font-size:16px;font-weight:650;margin-bottom:6px}
+  .hero .txt p{margin:0;color:var(--muted);font-size:13.5px}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+  .dot.ok{background:var(--ok)} .dot.mid{background:var(--warn)} .dot.todo{background:var(--todo)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:16px}
+  .bcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow)}
+  .bcard .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .bcard .code{font-family:var(--mono);font-size:12px;color:var(--faint)}
+  .bcard h3{font-size:15px;font-weight:640;margin-top:2px}
+  .bcard .pct{font-size:22px;font-weight:700;letter-spacing:-.02em}
+  .bar{height:9px;border-radius:6px;background:var(--track);overflow:hidden;display:flex;margin:12px 0 10px}
+  .bar i{display:block;height:100%}
+  .bar i.ok{background:var(--ok)} .bar i.mid{background:var(--warn)}
+  .counts{display:flex;gap:14px;font-size:12px;color:var(--muted)}
+  .counts b{color:var(--ink);font-weight:650}
+
+  section{margin-top:44px}
+  .s-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+  .s-head .sc{font-family:var(--mono);font-size:14px;color:var(--accent);font-weight:600}
+  .s-head h2{font-size:21px;font-weight:700;letter-spacing:-.01em}
+  .s-head .sp{margin-left:auto;font-size:13px;color:var(--muted);font-weight:600}
+
+  .sub{margin-top:22px}
+  .sub h3{font-size:14.5px;font-weight:650;display:flex;align-items:center;gap:10px;margin-bottom:2px}
+  .sub h3 .m{font-family:var(--mono);font-size:11.5px;color:var(--faint);font-weight:500}
+  .sub h3 .miniq{margin-left:auto;font-size:12px;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13.5px}
+  th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:600;padding:6px 10px;border-bottom:1px solid var(--line)}
+  td{padding:8px 10px;border-bottom:1px solid var(--line-2);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  td.st{white-space:nowrap;width:1%}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;line-height:1.3}
+  .pill.ok{background:var(--ok-bg);color:var(--ok)}
+  .pill.mid{background:var(--warn-bg);color:var(--warn)}
+  .pill.todo{background:var(--todo-bg);color:var(--todo)}
+  .pill.v2{background:transparent;color:var(--faint);border:1px dashed var(--line)}
+  .up{margin-left:8px;font-size:10.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+    padding:1px 6px;border-radius:5px;letter-spacing:.02em;white-space:nowrap}
+  td .note{display:block;color:var(--faint);font-size:12px;margin-top:2px}
+
+  .callout{margin-top:22px;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);
+    border-radius:12px;padding:18px 20px}
+  .callout h3{font-size:14px;font-weight:680;color:var(--accent);display:flex;gap:8px;align-items:center}
+  .callout ul{margin:10px 0 0;padding-left:18px;columns:2;column-gap:28px}
+  @media(max-width:640px){.callout ul{columns:1}}
+  .callout li{margin:4px 0;font-size:13px;break-inside:avoid}
+
+  .panel{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow)}
+  .panel h3{font-size:14px;font-weight:660;margin-bottom:10px}
+  .panel ol{margin:0;padding-left:20px} .panel ol li{margin:5px 0;font-size:13.5px}
+  .panel .inv{font-family:var(--mono);font-size:12.5px;background:var(--surface-2);border:1px solid var(--line-2);
+    border-radius:8px;padding:10px 12px;margin:8px 0;color:var(--muted)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:720px){.two{grid-template-columns:1fr}.hero{grid-template-columns:1fr;text-align:center;justify-items:center}.callout ul{columns:1}}
+  footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:var(--faint);font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+
+<div class="wrap">
+
+  <header class="head">
+    <div class="eyebrow">IGOUTECH · Gestion de stock multi-sites</div>
+    <h1>Rapport d'avancement</h1>
+    <p class="sub">État réel du code confronté à la cartographie fonctionnelle complète. Mise à jour après la finalisation des blocs <b>A (Socle)</b>, <b>B (Référentiel)</b>, <b>C (Flux)</b> et <b>D (Argent)</b>.</p>
+    <div class="meta">
+      <span><b>Date</b> 2 août 2026</span>
+      <span><b>Backend</b> Laravel 11 · PHP 8.3 · MariaDB</span>
+      <span><b>Frontend</b> React 18 · Vite · TypeScript</span>
+      <span><b>Qualité</b> PHPStan niv. 8 ✓ · Pint ✓ · Pest ✓ · 0 <code>any</code></span>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="ring" style="--p:80">
+      <div class="val"><div class="n tnum">~80%</div><div class="l">Global</div></div>
+    </div>
+    <div class="txt">
+      <h2>Achat → stock → vente → encaissement → pilotage : la boucle est fermée</h2>
+      <p>Blocs A et B terminés ; le Bloc C livre les bons de commande avec réceptions partielles (reliquats, CMUP), les ventes (devis/factures, prix résolus par client, contrôle plancher et crédit), les écrans transferts avec alerte transit, retours et ajustements motivés, et l'inventaire durci (théorique masqué, motifs, valorisation, feuille de comptage). Le Bloc D apporte le grand-livre client (blocage auto), les encaissements avec cycle des chèques, la balance âgée, la caisse et les charges. Le Bloc E ajoute les alertes consolidées (7 contrôles), les rapports (ventes, valorisation par lieu, marges, dormants) et la colonne transit dans la matrice — l'invariant <i>stock global = Σ lieux + transit</i> est visible à l'écran.</p>
+      <div class="legend">
+        <span><i class="dot ok"></i> Livré</span>
+        <span><i class="dot mid"></i> Partiel</span>
+        <span><i class="dot todo"></i> À faire</span>
+        <span><span class="up" style="margin:0">▲ nouveau</span> livré dans cette itération</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUMMARY GRID -->
+  <div class="grid">
+    <div class="bcard">
+      <div class="top"><div><div class="code">Bloc A</div><h3>Socle · Sécurité</h3></div><div class="pct tnum">100%</div></div>
+      <div class="bar"><i class="ok" style="width:100%"></i></div>
+      <div class="counts"><span><b class="tnum">26</b> livré</span><span><b class="tnum">0</b> partiel</span><span><b class="tnum">0</b> à faire</span></div>
+    </div>
+    <div class="bcard">
+      <div class="top"><div><div class="code">Bloc B</div><h3>Référentiel</h3></div><div class="pct tnum">95%</div></div>
+      <div class="bar"><i class="ok" style="width:93%"></i><i class="mid" style="width:3%"></i></div>
+      <div class="counts"><span><b class="tnum">33</b> livré</span><span><b class="tnum">1</b> partiel</span><span><b class="tnum">1</b> à faire</span></div>
+    </div>
+    <div class="bcard">
+      <div class="top"><div><div class="code">Bloc C</div><h3>Flux stock</h3></div><div class="pct tnum">78%</div></div>
+      <div class="bar"><i class="ok" style="width:72%"></i><i class="mid" style="width:6%"></i></div>
+      <div class="counts"><span><b class="tnum">40</b> livré</span><span><b class="tnum">4</b> partiel</span><span><b class="tnum">9</b> à faire</span></div>
+    </div>
+    <div class="bcard">
+      <div class="top"><div><div class="code">Bloc D</div><h3>Argent</h3></div><div class="pct tnum">75%</div></div>
+      <div class="bar"><i class="ok" style="width:70%"></i><i class="mid" style="width:5%"></i></div>
+      <div class="counts"><span><b class="tnum">15</b> livré</span><span><b class="tnum">2</b> partiel</span><span><b class="tnum">3</b> à faire</span></div>
+    </div>
+    <div class="bcard">
+      <div class="top"><div><div class="code">Bloc E</div><h3>Pilotage</h3></div><div class="pct tnum">70%</div></div>
+      <div class="bar"><i class="ok" style="width:62%"></i><i class="mid" style="width:12%"></i></div>
+      <div class="counts"><span><b class="tnum">14</b> livré</span><span><b class="tnum">3</b> partiel</span><span><b class="tnum">6</b> à faire</span></div>
+    </div>
+    <div class="bcard">
+      <div class="top"><div><div class="code">Bloc F</div><h3>Terrain</h3></div><div class="pct tnum">25%</div></div>
+      <div class="bar"><i class="ok" style="width:20%"></i><i class="mid" style="width:5%"></i></div>
+      <div class="counts"><span><b class="tnum">2</b> livré</span><span><b class="tnum">1</b> partiel</span><span><b class="tnum">7</b> à faire</span></div>
+    </div>
+  </div>
+
+  <!-- NEW THIS ITERATION -->
+  <div class="callout">
+    <h3>▲ Livré dans cette itération (Blocs C &amp; D)</h3>
+    <ul>
+      <li><b>C1</b> Bons de commande + réception partielle/totale (reliquats, CMUP, dernier prix fournisseur)</li>
+      <li><b>C1</b> Retour fournisseur tracé + suggestions de réapprovisionnement</li>
+      <li><b>C2</b> Ventes : devis &amp; factures, prix résolus par client/quantité, remise contrôlée, plancher</li>
+      <li><b>C2</b> Confirmation = sortie de stock + créance ; annulation = retour + contre-passation</li>
+      <li><b>C3</b> Ajustement direct à motif obligatoire · retour client revendable/défectueux</li>
+      <li><b>C4</b> Écrans transferts : envoi, réception avec écarts, alerte transit &gt; 3 jours</li>
+      <li><b>C5</b> Inventaire durci : théorique masqué, motifs d'écart obligatoires, valorisation, feuille de comptage</li>
+      <li><b>D1</b> Grand-livre client par événements + blocage automatique au plafond + balance âgée</li>
+      <li><b>D2</b> Encaissements (espèces/chèque/virement/carte) + cycle des chèques + relevé client</li>
+      <li><b>D3</b> Sessions de caisse (fonds, clôture, écart) · <b>D4</b> Charges avec justificatif et validation</li>
+      <li><b>E1</b> Valorisation du stock par lieu · matrice article×lieu avec colonne <i>transit</i></li>
+      <li><b>E2</b> Écran Alertes : 7 contrôles consolidés (seuils, plancher, crédit, transit, échéances, inventaires, charges) avec lien d'action</li>
+      <li><b>E3</b> Écran Rapports : ventes par lieu/vendeur/article (+ export Excel), marges réalisées, articles dormants</li>
+    </ul>
+  </div>
+
+  <!-- ============ BLOC A ============ -->
+  <section>
+    <div class="s-head"><span class="sc">A</span><h2>Socle — Administration &amp; sécurité</h2><span class="sp tnum">100%</span></div>
+    <div class="two">
+      <div class="sub">
+        <h3>A1 · Accès &amp; Sécurité<span class="miniq">11 / 11</span></h3>
+        <table><tbody>
+          <tr><td>Permissions, rôles, résolution + cache, dérogations, middleware</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>CRUD utilisateurs + invitation, attribution rôles, matrice</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Sessions actives &amp; déconnexion forcée</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Journal d'audit (append-only + export)</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Politique mot de passe, tentatives, verrouillage</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="sub">
+        <h3>A2 · Lieux + A3 · Paramètres<span class="miniq">15 / 15</span></h3>
+        <table><tbody>
+          <tr><td>Lieux, types, hiérarchie véhicules, isolation par lieu</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Rattachement users ↔ lieux, fiche lieu (KPIs)</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Société (ICE, RC, IF), règles de gestion, en-têtes d'impression</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Taux de TVA, modes de paiement, numérotation documents</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Sauvegarde SQL, multilingue FR/AR + RTL</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOC B ============ -->
+  <section>
+    <div class="s-head"><span class="sc">B</span><h2>Référentiel — Ce que l'on vend</h2><span class="sp tnum">95%</span></div>
+
+    <div class="sub">
+      <h3>B1 · Catalogue <span class="m">Domain/Catalog</span><span class="miniq">14 / 14</span></h3>
+      <table>
+        <thead><tr><th>Sous-module</th><th class="st">État</th></tr></thead>
+        <tbody>
+          <tr><td>Catégories (hiérarchie, suppression protégée) + réorganisation<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Marques + détection auto · Unités (<code>is_decimal</code>)</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Articles CRUD (marque, unité, TVA, série, code-barres) · tri · import · export · suppression groupée</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Fiche technique (<code>product_attributes</code> + modèles par catégorie)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Médias — image principale + secondaires, facultatives<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Numéros de série (<code>product_serials</code>) : gestion en lot<span class="up">▲</span><span class="note">Liaison automatique aux réceptions/ventes viendra avec le Bloc C</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Codes-barres (Code 128) + étiquettes 3 formats, planche A4<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Articles composés / packs</td><td class="st"><span class="pill v2">v2</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sub">
+      <h3>B2 · Tarification <span class="m">Domain/Pricing</span><span class="miniq">12 / 12</span></h3>
+      <table>
+        <thead><tr><th>Sous-module</th><th class="st">État</th></tr></thead>
+        <tbody>
+          <tr><td>3 niveaux, append-only + historique, <code>PriceResolver</code>, marges, CMUP, contrôle d'ordre, quantités min, éditeur, exports</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Mise à jour en masse + prévisualisation<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Prix par défaut du client<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Alerte marge sous plancher (écran)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Promotions datées</td><td class="st"><span class="pill v2">v2</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="two">
+      <div class="sub">
+        <h3>B3 · Fournisseurs <span class="m">Domain/Purchasing</span><span class="miniq">4 / 5</span></h3>
+        <table>
+          <thead><tr><th>Sous-module</th><th class="st">État</th></tr></thead>
+          <tbody>
+            <tr><td>Fiche fournisseur (CRUD)</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Contacts multiples<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td><code>product_supplier</code> (réf, prix, délai)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Statistiques fournisseur<span class="up">▲</span><span class="note">S'enrichiront avec les achats (Bloc C1)</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Échéancier &amp; règlements<span class="note">Dépend du module Argent (D2)</span></td><td class="st"><span class="pill todo">À faire</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sub">
+        <h3>B4 · Clients <span class="m">Domain/Customers</span><span class="miniq">5 / 5</span></h3>
+        <table>
+          <thead><tr><th>Sous-module</th><th class="st">État</th></tr></thead>
+          <tbody>
+            <tr><td>Fiche client (particulier / société, ICE)</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Plafond de crédit + solde · blocage / déblocage</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Type de prix par défaut<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Vendeur référent, lieu de rattachement<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+            <tr><td>Fidélité</td><td class="st"><span class="pill v2">v2</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOC C ============ -->
+  <section>
+    <div class="s-head"><span class="sc">C</span><h2>Flux — Ce qui fait bouger le stock</h2><span class="sp tnum">78%</span></div>
+
+    <div class="two">
+      <div class="sub">
+        <h3>C1 · Achats<span class="miniq">6 / 9</span></h3>
+        <table><tbody>
+          <tr><td>Bon de commande + passage en commande<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Réception totale / partielle avec reliquats<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Recalcul CMUP + dernier prix fournisseur mémorisé<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Retour fournisseur (return_out tracé)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Suggestions de réapprovisionnement (sous seuil)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Facture d'achat + rapprochement · workflow d'approbation · n° série à la réception</td><td class="st"><span class="pill todo">À faire</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="sub">
+        <h3>C2 · Ventes<span class="miniq">6 / 10</span></h3>
+        <table><tbody>
+          <tr><td>Devis / proforma<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Facture (sortie stock + créance à la confirmation)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Prix par client (type par défaut + paliers), contrôle plancher<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Remises + autorisation au-delà de la limite<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Retour client / annulation avec contre-passation<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Ouverture / clôture de caisse, écarts<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Interface POS tactile · ticket de caisse · réservations</td><td class="st"><span class="pill todo">À faire</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+
+    <div class="two">
+      <div class="sub">
+        <h3>C3 · Stock + C4 · Transferts<span class="miniq">20 / 21</span></h3>
+        <table><tbody>
+          <tr><td>Socle : append-only, CMUP, verrous, stock négatif refusé</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Bons de sortie / d'entrée · écrans stock, matrice, journal + exports</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Ajustement direct à motif obligatoire<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Retour au stock : revendable / défectueux (sortie SAV nette)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Transferts : écrans envoi + réception avec écarts<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Alerte transit &gt; 3 jours<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Réapprovisionnement automatique (commande générée)</td><td class="st"><span class="pill mid">Partiel</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="sub">
+        <h3>C5 · Inventaires<span class="miniq">9 / 14</span></h3>
+        <table><tbody>
+          <tr><td>Workflow complet + régularisation admin + mouvements adjustment</td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Théorique masqué jusqu'à la saisie du comptage<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Motifs d'écart obligatoires<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Valorisation des écarts (au coût d'achat)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Feuille de comptage sans théorique (Excel/PDF)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Inventaire véhicule (par lieu) · historique par lieu</td><td class="st"><span class="pill mid">Partiel</span></td></tr>
+          <tr><td>Gel du stock (snapshot) · types d'inventaire · double comptage</td><td class="st"><span class="pill todo">À faire</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOC D ============ -->
+  <section>
+    <div class="s-head"><span class="sc">D</span><h2>Argent</h2><span class="sp tnum">75%</span></div>
+    <div class="two">
+      <div class="sub">
+        <h3>D1 · Crédits + D2 · Règlements<span class="miniq">9 / 12</span></h3>
+        <table><tbody>
+          <tr><td>Grand-livre client par événements (jamais d'UPDATE direct du solde)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Blocage automatique au dépassement du plafond<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Balance âgée (0-30 / 31-60 / 61-90 / +90)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Encaissements + affectation à une facture (statut payé/partiel)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Cycle des chèques : reçu → déposé → encaissé / impayé<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Relevé client (API)<span class="up">▲</span><span class="note">Écran de consultation à brancher côté Clients</span></td><td class="st"><span class="pill mid">Partiel</span></td></tr>
+          <tr><td>Relances multi-niveaux · créances douteuses · règlements fournisseurs</td><td class="st"><span class="pill todo">À faire</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="sub">
+        <h3>D3 · Caisse + D4 · Charges<span class="miniq">6 / 8</span></h3>
+        <table><tbody>
+          <tr><td>Session de caisse : ouverture, fonds, clôture, écart calculé<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Historique des sessions par lieu<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Catégories de charges + saisie avec justificatif photo<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Charges par lieu/vendeur + validation du responsable<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td>Versements des vendeurs · journal de caisse détaillé</td><td class="st"><span class="pill todo">À faire</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOCS E-F ============ -->
+  <section>
+    <div class="s-head"><span class="sc">E·F</span><h2>Pilotage · Terrain</h2></div>
+    <div class="panel">
+      <table>
+        <thead><tr><th>Bloc</th><th>Contenu</th><th class="st">État</th></tr></thead>
+        <tbody>
+          <tr><td><b>E1</b> Vue consolidée</td><td>Dashboard KPI, stock global, valorisation par lieu, matrice avec colonne transit, comparatif de performance par lieu (rapport ventes)<span class="up">▲</span></td><td class="st"><span class="pill ok">Livré</span></td></tr>
+          <tr><td><b>E2</b> Alertes</td><td>7 contrôles consolidés avec lien d'action (écran Alertes, rafraîchi chaque minute)<span class="up">▲</span> ; règles paramétrables (<code>alert_rules</code>) et canaux e-mail/SMS à faire</td><td class="st"><span class="pill mid">Partiel</span></td></tr>
+          <tr><td><b>E3</b> Rapports</td><td>Ventes par lieu/vendeur/article + export Excel, valorisation, marges, dormants<span class="up">▲</span> ; rotation et rapport achats à faire</td><td class="st"><span class="pill mid">Partiel</span></td></tr>
+          <tr><td><b>F1</b> Stock véhicule</td><td>Type vehicle, alimentation par transfert, inventaire par véhicule (via inventaire par lieu) livrés ; cycle hebdomadaire automatique à faire</td><td class="st"><span class="pill mid">Partiel</span></td></tr>
+          <tr><td><b>F2</b> App mobile vendeur</td><td>Non démarrée — projet séparé (Expo) ; l'interface web est responsive en attendant</td><td class="st"><span class="pill todo">À faire</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- INVARIANTS + NEXT -->
+  <section class="two">
+    <div class="panel">
+      <h3>Invariants — vrais dans le code actuel</h3>
+      <div class="inv">Stock global = Σ (stock par lieu) + marchandise en transit</div>
+      <div class="inv"><code>stock_movements</code> : aucun UPDATE ni DELETE — corrections par mouvements inverses</div>
+      <div class="inv">Isolation : un utilisateur ne voit que ses lieux (sauf <code>stock.view_global</code>)</div>
+      <div class="inv">Un inventaire validé ne modifie jamais le CMUP — seulement les quantités</div>
+    </div>
+    <div class="panel">
+      <h3>Ordre recommandé pour la suite</h3>
+      <ol>
+        <li><b>Interface POS tactile</b> + ticket de caisse (la vente back-office existe déjà)</li>
+        <li><b>Règles d'alertes paramétrables</b> (<code>alert_rules</code>) + canaux e-mail/SMS</li>
+        <li><b>Factures d'achat</b> + règlements fournisseurs (clôt le cycle achats)</li>
+        <li><b>Finitions inventaire</b> : gel snapshot, types, double comptage, cycle véhicule hebdomadaire</li>
+        <li><b>Appli mobile vendeur</b> (mon stock, vente, encaissement, hors ligne — projet Expo séparé)</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <span>IGOUTECH · rapport mis à jour le 2 août 2026 — Blocs A, B, C, D &amp; E livrés</span>
+    <span>9 domaines · 32 contrôleurs API · 23 modules front · 133 tests verts · PHPStan niv. 8</span>
+  </footer>
+</div>
