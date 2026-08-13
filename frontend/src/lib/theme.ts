@@ -1,6 +1,6 @@
 export type Theme = 'light' | 'dark'
 
-const STORAGE_KEY = 'igoutech-theme'
+const STORAGE_KEY = 'afla-theme'
 
 export function getStoredTheme(): Theme {
   const stored = localStorage.getItem(STORAGE_KEY)

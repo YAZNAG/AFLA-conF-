@@ -15,7 +15,7 @@ final class SettingsCatalog
      */
     public const DEFINITIONS = [
         // Société
-        'company_name' => ['group' => 'company', 'type' => 'string', 'default' => 'IGOUTECH'],
+        'company_name' => ['group' => 'company', 'type' => 'string', 'default' => 'AFLA CONFIANCE'],
         'company_ice' => ['group' => 'company', 'type' => 'string', 'default' => ''],
         'company_rc' => ['group' => 'company', 'type' => 'string', 'default' => ''],
         'company_if' => ['group' => 'company', 'type' => 'string', 'default' => ''],

@@ -226,7 +226,7 @@ final class StockExitController extends Controller
 
         $period = trim($request->string('date_from')->value().' → '.$request->string('date_to')->value(), ' →');
         $title = 'Sorties de stock'.($period !== '' ? " ({$period})" : '');
-        $filename = 'IGOUTECH_sorties-stock'.($request->string('date_from')->isNotEmpty() ? '_'.$request->string('date_from')->value() : '').($request->string('date_to')->isNotEmpty() ? '_'.$request->string('date_to')->value() : '');
+        $filename = 'AFLA_CONFIANCE_sorties-stock'.($request->string('date_from')->isNotEmpty() ? '_'.$request->string('date_from')->value() : '').($request->string('date_to')->isNotEmpty() ? '_'.$request->string('date_to')->value() : '');
 
         if ($request->string('format')->value() === 'pdf') {
             return Pdf::loadHtml(HtmlTable::render($title, $headings, $rows))

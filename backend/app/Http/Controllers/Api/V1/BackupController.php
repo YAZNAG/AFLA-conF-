@@ -54,7 +54,7 @@ final class BackupController extends Controller
 
         $audit->log(action: 'system.backup', description: 'Sauvegarde de la base téléchargée', module: 'settings');
 
-        $filename = 'igoutech-backup-'.now()->format('Ymd-His').'.sql';
+        $filename = 'afla-confiance-backup-'.now()->format('Ymd-His').'.sql';
         $sql = $process->getOutput();
 
         return response()->streamDownload(function () use ($sql): void {

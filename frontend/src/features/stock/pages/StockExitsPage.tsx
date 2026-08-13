@@ -59,7 +59,7 @@ export function StockExitsPage() {
     setExporting(format)
     try {
       const suffix = dateFrom || dateTo ? `_${dateFrom || 'debut'}_${dateTo || 'fin'}` : ''
-      await downloadFile(stockExitsExportUrl(format, filters), `IGOUTECH_sorties-stock${suffix}.${format}`)
+      await downloadFile(stockExitsExportUrl(format, filters), `AFLA_CONFIANCE_sorties-stock${suffix}.${format}`)
     } finally {
       setExporting(null)
     }

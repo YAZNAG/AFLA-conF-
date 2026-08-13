@@ -6,15 +6,19 @@
     @php
         /* Identité légale, regroupée ici : elle se répète dans l'en-tête et le
            pied, et la corriger à deux endroits finirait par produire deux
-           versions divergentes. Reprise de la facture officielle IGOUTECH. */
+           versions divergentes. Reprise du papier à en-tête officiel
+           AFLA CONFIANCE SARL. */
         $societe = [
-            'raison' => 'STE IGOUTECH S.A.R.L.',
-            'adresse' => 'N 82 BIS HAY EL GHAYATEN AV ESSAADYINE DCHEIRA EL JIHADIA (M)',
-            'ice' => '003519480000090',
-            'if' => '66007361',
-            'tp' => '49706001',
-            'gsm' => '0661341783 / 0526455552',
-            'email' => 'igoutechsarl@gmail.com',
+            'raison' => 'STE AFLA CONFIANCE S.A.R.L.',
+            'tagline' => 'Travaux divers – Construction – Aménagement – Négoce',
+            'capital' => '100 000,00 DHS',
+            'adresse' => 'LOTISSEMENT N°13 BNI IZNASSEN, DCHEIRA EL JIHADIA – INEZGANE',
+            'ice' => '003621562000034',
+            'if' => '66139457',
+            'tp' => '49706331',
+            'rc' => '32575',
+            'banque' => 'CIH AGADIR FONTY – C.B : 230 010 6349043221031900 48',
+            'gsm' => '0606062795 / 0633667796',
         ];
     @endphp
     <style>
@@ -39,7 +43,7 @@
 
         /* Après le reset, sans quoi il annulerait ce padding. La réserve du bas
            doit dépasser la hauteur du pied fixe, sinon le contenu passe dessous. */
-        .sheet { padding: 30px 34px 72px 34px; }
+        .sheet { padding: 30px 34px 90px 34px; }
 
         body {
             font-family: 'DejaVu Sans', Helvetica, sans-serif;
@@ -172,10 +176,10 @@
         /* ---- Pied de page ---- */
         .doc-footer {
             position: fixed;
-            bottom: 16px;
+            bottom: 14px;
             left: 34px;
             right: 34px;
-            height: 42px;
+            height: 60px;
             font-size: 6.5pt;
             color: #5C6169;
             border-top: 0.8pt solid #141414;
@@ -215,12 +219,12 @@
             </tr>
         </table>
         <span class="legal">
-            {{ $societe['raison'] }} &nbsp;S.Social : {{ $societe['adresse'] }},
-            ICE : {{ $societe['ice'] }} , IF : {{ $societe['if'] }} , TP : {{ $societe['tp'] }}
+            {{ $societe['raison'] }} au capital de {{ $societe['capital'] }} &nbsp;S.Social : {{ $societe['adresse'] }},
+            ICE : {{ $societe['ice'] }} , IF : {{ $societe['if'] }} , TP : {{ $societe['tp'] }} , RC : {{ $societe['rc'] }}
         </span>
         <span class="legal">
-            GSM : {{ $societe['gsm'] }} &nbsp;<span class="sep">&#9670;</span>&nbsp;
-            Email : {{ $societe['email'] }}
+            Tél : {{ $societe['gsm'] }} &nbsp;<span class="sep">&#9670;</span>&nbsp;
+            Banque : {{ $societe['banque'] }}
         </span>
     </div>
 
@@ -229,14 +233,14 @@
         <tr>
             <td style="width: 45%;">
                 {{-- Logo en image : DomPDF ne rend pas le SVG de façon fiable. --}}
-                <img src="{{ public_path('images/igoutech-logo.png') }}" alt="iGouTech" style="height: 44px;">
+                <img src="{{ public_path('images/afla-logo.png') }}" alt="AFLA CONFIANCE" style="height: 52px;">
             </td>
             <td style="width: 55%;">
                 <div class="company-tag">{{ $societe['raison'] }}</div>
                 <div class="company-details">
+                    {{ $societe['tagline'] }}<br>
                     {{ $societe['adresse'] }}<br>
-                    {{ $societe['gsm'] }}<br>
-                    {{ $societe['email'] }}
+                    Tél : {{ $societe['gsm'] }}
                 </div>
             </td>
         </tr>

@@ -249,7 +249,7 @@ final class StockEntryController extends Controller
 
         $period = trim($request->string('date_from')->value().' → '.$request->string('date_to')->value(), ' →');
         $title = 'Entrées de stock'.($period !== '' ? " ({$period})" : '');
-        $filename = 'IGOUTECH_entrees-stock'.($request->string('date_from')->isNotEmpty() ? '_'.$request->string('date_from')->value() : '').($request->string('date_to')->isNotEmpty() ? '_'.$request->string('date_to')->value() : '');
+        $filename = 'AFLA_CONFIANCE_entrees-stock'.($request->string('date_from')->isNotEmpty() ? '_'.$request->string('date_from')->value() : '').($request->string('date_to')->isNotEmpty() ? '_'.$request->string('date_to')->value() : '');
 
         if ($request->string('format')->value() === 'pdf') {
             return Pdf::loadHtml(HtmlTable::render($title, $headings, $rows))

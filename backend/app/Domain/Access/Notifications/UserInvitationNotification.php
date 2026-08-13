@@ -36,8 +36,8 @@ final class UserInvitationNotification extends Notification
             .'/invitation?token='.$this->token.'&email='.urlencode($email);
 
         return (new MailMessage)
-            ->subject('Invitation IGOUTECH — définir votre mot de passe')
-            ->greeting('Bienvenue sur IGOUTECH')
+            ->subject('Invitation AFLA CONFIANCE — définir votre mot de passe')
+            ->greeting('Bienvenue sur AFLA CONFIANCE')
             ->line('Un compte vient de vous être créé. Définissez votre mot de passe pour l\'activer.')
             ->action('Définir mon mot de passe', $url)
             ->line('Ce lien expire dans 72 heures.');

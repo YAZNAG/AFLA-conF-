@@ -177,9 +177,9 @@ final class ProductCostController extends Controller
         if ($request->string('format')->value() === 'pdf') {
             return Pdf::loadHtml(HtmlTable::render('Coûts des articles (CMUP)', $headings, $rows))
                 ->setPaper('a4', 'landscape')
-                ->download('IGOUTECH_couts-articles.pdf');
+                ->download('AFLA_CONFIANCE_couts-articles.pdf');
         }
 
-        return Excel::download(new ArrayExport($headings, $rows), 'IGOUTECH_couts-articles.xlsx');
+        return Excel::download(new ArrayExport($headings, $rows), 'AFLA_CONFIANCE_couts-articles.xlsx');
     }
 }

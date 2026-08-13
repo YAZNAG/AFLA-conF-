@@ -13,7 +13,7 @@ export function BackupPage() {
     setError(null)
     try {
       const stamp = new Date().toISOString().slice(0, 10)
-      await downloadFile('/backup', `igoutech-backup-${stamp}.sql`)
+      await downloadFile('/backup', `afla-confiance-backup-${stamp}.sql`)
     } catch {
       setError('Sauvegarde impossible. Vérifiez que mysqldump est accessible (BACKUP_MYSQLDUMP_PATH).')
     } finally {

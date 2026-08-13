@@ -75,7 +75,7 @@ export function ProductCostsPage() {
       const params = new URLSearchParams({ format })
       if (search) params.set('search', search)
       if (categoryId) params.set('category_id', String(categoryId))
-      await downloadFile(`/product-costs/export?${params.toString()}`, `IGOUTECH_couts-articles.${format}`)
+      await downloadFile(`/product-costs/export?${params.toString()}`, `AFLA_CONFIANCE_couts-articles.${format}`)
     } finally {
       setExporting(null)
     }

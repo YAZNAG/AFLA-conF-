@@ -43,7 +43,7 @@ final class HtmlTable
             td { padding: 4px 7px; font-size: 10px; }
         </style></head><body>
             <h1>{$title}</h1>
-            <div class="meta">IGOUTECH — {$count} ligne(s) — {$date}</div>
+            <div class="meta">AFLA CONFIANCE — {$count} ligne(s) — {$date}</div>
             <table><thead><tr>{$head}</tr></thead><tbody>{$body}</tbody></table>
         </body></html>
         HTML;

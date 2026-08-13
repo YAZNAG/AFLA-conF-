@@ -1,6 +1,6 @@
 export type Lang = 'fr' | 'ar'
 
-const STORAGE_KEY = 'igoutech-lang'
+const STORAGE_KEY = 'afla-lang'
 
 export function getStoredLang(): Lang {
   return localStorage.getItem(STORAGE_KEY) === 'ar' ? 'ar' : 'fr'

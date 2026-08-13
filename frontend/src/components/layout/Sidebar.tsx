@@ -1,6 +1,6 @@
 import { X } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
-import logoFull from '@/assets/logo/igoutech-full.svg'
+import logoFull from '@/assets/logo/afla-full.svg'
 import { usePermission } from '@/hooks/usePermission'
 import { cn } from '@/lib/utils'
 import { navGroups } from './nav'
@@ -35,7 +35,7 @@ export function Sidebar({ open = false, onClose }: SidebarProps) {
         )}
       >
         <div className="flex h-16 items-center justify-between border-b border-line px-5">
-          <img src={logoFull} alt="IGOUTECH" className="h-8 w-auto" />
+          <img src={logoFull} alt="AFLA CONFIANCE" className="h-8 w-auto" />
           <button
             type="button"
             onClick={onClose}
