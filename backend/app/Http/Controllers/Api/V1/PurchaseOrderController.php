@@ -212,21 +212,20 @@ final class PurchaseOrderController extends Controller
 
     /**
      * PDF du bon de commande (sans aucun montant : règle métier).
+     * Disponible dès le brouillon pour relecture avant envoi — le document
+     * porte alors un filigrane BROUILLON pour qu'il ne soit pas pris pour
+     * un bon officiel.
      * GET /purchase-orders/{id}/pdf
      */
     public function pdf(PurchaseOrder $purchaseOrder): Response
     {
-        // Le PDF n'existe que pour un bon envoyé ou plus (jamais en brouillon).
-        if ($purchaseOrder->status()->first()?->code === 'draft') {
-            return response()->json(['message' => 'Le PDF n\'est disponible que pour un bon de commande envoyé.'], 422);
-        }
-
         $purchaseOrder->load(['supplier', 'warehouse', 'status']);
         $lines = $purchaseOrder->lines()->with('product.unit')->orderBy('position')->get();
 
         $pdf = Pdf::loadView('pdf.purchase-order', [
             'order' => $purchaseOrder,
             'lines' => $lines,
+            'isDraft' => $purchaseOrder->status?->code === 'draft',
         ])->setPaper('a4');
 
         return $pdf->download("{$purchaseOrder->number}.pdf");

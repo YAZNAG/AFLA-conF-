@@ -68,7 +68,9 @@ export function PurchaseOrderDetailPage() {
   const canSendOrder = order.can_send && can('purchase.create')
   const canCancelOrder = order.can_cancel && can('purchase.create')
   const canReceiveOrder = order.can_receive && can('receipt.create')
-  const canDownloadPdf = order.status.code !== 'draft' && order.status.code !== 'cancelled'
+  // Dès le brouillon : relecture avant envoi (le PDF porte alors un
+  // filigrane BROUILLON côté serveur).
+  const canDownloadPdf = order.status.code !== 'cancelled'
 
   const mutationError = apiErrorMessage(sendMutation.error) ?? apiErrorMessage(cancelMutation.error)
 

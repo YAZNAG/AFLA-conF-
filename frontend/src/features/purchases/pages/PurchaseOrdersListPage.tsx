@@ -312,7 +312,7 @@ export function PurchaseOrdersListPage() {
                                 <Pencil className="h-4 w-4" />
                               </Button>
                             ) : null}
-                            {order.status.code !== 'draft' && order.status.code !== 'cancelled' ? (
+                            {order.status.code !== 'cancelled' ? (
                               <Button
                                 variant="ghost"
                                 size="sm"
