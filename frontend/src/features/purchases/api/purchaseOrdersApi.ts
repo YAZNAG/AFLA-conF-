@@ -199,6 +199,13 @@ export async function receivePurchaseOrder(
   return data
 }
 
+/** Création rapide d'un article depuis le bon de commande : nom seul, SKU auto. */
+export async function quickCreateProduct(name: string): Promise<ProductOption> {
+  await ensureCsrfCookie()
+  const { data } = await api.post<{ data: RawProduct }>('/products/quick', { name })
+  return toProductOption(data.data)
+}
+
 export async function searchProducts(search: string, warehouseId?: number): Promise<ProductOption[]> {
   const { data } = await api.get<{ data: RawProduct[] }>('/products', {
     params: { search, warehouse_id: warehouseId || undefined, per_page: 20 },

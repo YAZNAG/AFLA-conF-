@@ -105,6 +105,9 @@ Route::prefix('v1')->group(function () {
         Route::get('products/export', [ProductController::class, 'export'])->middleware('can:product.view');
         Route::post('products/import', [ProductController::class, 'import'])->middleware('can:product.import');
         Route::post('products/bulk-delete', [ProductController::class, 'bulkDestroy'])->middleware('can:product.delete');
+        // Création rapide depuis le bon de commande : ouverte à qui peut créer
+        // un bon de commande (le manager n'a pas product.create).
+        Route::post('products/quick', [ProductController::class, 'quickStore'])->middleware('can:purchase.create');
         Route::get('products/{product}', [ProductController::class, 'show'])->middleware('can:product.view');
         Route::post('products', [ProductController::class, 'store'])->middleware('can:product.create');
         Route::put('products/{product}', [ProductController::class, 'update'])->middleware('can:product.update');

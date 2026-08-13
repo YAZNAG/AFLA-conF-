@@ -11,6 +11,7 @@ use App\Domain\Catalog\Actions\UpdateProductAction;
 use App\Domain\Catalog\DTOs\PricingData;
 use App\Domain\Catalog\DTOs\ProductData;
 use App\Domain\Catalog\Exceptions\ProductInUseException;
+use App\Domain\Catalog\Models\Category;
 use App\Domain\Catalog\Models\Product;
 use App\Domain\Catalog\Services\ProductInsightsService;
 use App\Domain\Stock\Models\Stock;
@@ -94,6 +95,41 @@ final class ProductController extends Controller
         $product = $action->execute(ProductData::fromArray($request->validated()));
 
         return ProductResource::make($product)
+            ->response()
+            ->setStatusCode(201);
+    }
+
+    /**
+     * Création rapide depuis le bon de commande : seul le nom est saisi.
+     * SKU généré automatiquement, catégorie de repli « DIVERS ». L'article
+     * pourra être complété ensuite dans le paramétrage du catalogue.
+     */
+    public function quickStore(Request $request, CreateProductAction $action): JsonResponse
+    {
+        $validated = $request->validate([
+            'name' => ['required', 'string', 'max:191'],
+        ]);
+
+        $category = Category::query()->firstOrCreate(
+            ['name' => 'DIVERS'],
+            ['is_active' => true],
+        );
+
+        // SKU séquentiel dérivé du dernier id ; on avance tant que la
+        // référence existe (trous possibles après suppressions).
+        $next = (int) Product::query()->max('id') + 1;
+        do {
+            $sku = 'ART-'.str_pad((string) $next, 5, '0', STR_PAD_LEFT);
+            $next++;
+        } while (Product::query()->where('sku', $sku)->exists());
+
+        $product = $action->execute(ProductData::fromArray([
+            'sku' => $sku,
+            'name' => $validated['name'],
+            'category_id' => $category->id,
+        ]));
+
+        return ProductResource::make($product->load(['category:id,name', 'unit:id,code']))
             ->response()
             ->setStatusCode(201);
     }

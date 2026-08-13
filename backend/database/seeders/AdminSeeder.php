@@ -15,8 +15,8 @@ final class AdminSeeder extends Seeder
     public function run(): void
     {
         // Lu via config (compatible config:cache).
-        $email = config('igoutech.admin.email');
-        $password = config('igoutech.admin.password');
+        $email = config('afla.admin.email');
+        $password = config('afla.admin.password');
 
         if (! is_string($email) || ! is_string($password) || $email === '' || $password === '') {
             throw new RuntimeException('ADMIN_EMAIL et ADMIN_PASSWORD doivent être définis dans le .env.');
@@ -25,7 +25,7 @@ final class AdminSeeder extends Seeder
         $admin = User::updateOrCreate(
             ['email' => $email],
             [
-                'name' => 'Administrateur IGOUTECH',
+                'name' => 'Administrateur AFLA CONFIANCE',
                 'password' => Hash::make($password),
                 'warehouse_id' => null, // accès non restreint à un lieu
                 'is_active' => true,

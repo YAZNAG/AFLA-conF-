@@ -39,7 +39,7 @@ final class DemoTransactionsSeeder extends Seeder
             return;
         }
 
-        $admin = User::query()->where('email', config('igoutech.admin.email'))->firstOrFail();
+        $admin = User::query()->where('email', config('afla.admin.email'))->firstOrFail();
         $warehouseId = 1; // DEP-01 Dépôt principal
         $suppliers = Supplier::query()->take(3)->get();
         $customers = Customer::query()->where('is_blocked', false)->take(6)->get();

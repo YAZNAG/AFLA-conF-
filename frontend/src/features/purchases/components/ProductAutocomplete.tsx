@@ -1,8 +1,8 @@
-import { Loader2, Search } from 'lucide-react'
+import { Loader2, Plus, Search } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Badge } from '@/components/ui/Badge'
 import { Input } from '@/components/ui/Input'
-import { useProductAutoComplete } from '../hooks'
+import { useProductAutoComplete, useQuickCreateProduct } from '../hooks'
 import type { ProductOption } from '../api/purchaseOrdersApi'
 
 interface ProductAutocompleteProps {
@@ -38,6 +38,7 @@ export function ProductAutocomplete({
 
   const debouncedSearch = useDebouncedValue(value, 250)
   const { data: options = [], isFetching } = useProductAutoComplete(debouncedSearch, warehouseId)
+  const quickCreate = useQuickCreateProduct()
 
   const filteredOptions = options.filter((o) => !exclude.includes(o.id))
   const searching = value.trim().length >= 1
@@ -57,6 +58,14 @@ export function ProductAutocomplete({
     onChange('')
     setIsOpen(false)
     inputRef.current?.focus()
+  }
+
+  /* Article introuvable : le créer à la volée (SKU auto, catégorie DIVERS)
+     puis l'ajouter à la ligne comme s'il avait été trouvé. */
+  const handleQuickCreate = () => {
+    const name = value.trim()
+    if (name.length === 0 || quickCreate.isPending) return
+    quickCreate.mutate(name, { onSuccess: handleSelect })
   }
 
   return (
@@ -81,9 +90,33 @@ export function ProductAutocomplete({
       {isOpen && searching ? (
         <div className="absolute top-full z-50 mt-1 w-full overflow-hidden rounded-lg border border-line-2 bg-card shadow-xl">
           {filteredOptions.length === 0 ? (
-            <p className="px-4 py-3 text-sm text-muted">
-              {isFetching ? 'Recherche…' : 'Aucun article trouvé.'}
-            </p>
+            isFetching ? (
+              <p className="px-4 py-3 text-sm text-muted">Recherche…</p>
+            ) : (
+              <div className="px-4 py-3">
+                <p className="mb-2 text-sm text-muted">Aucun article trouvé.</p>
+                <button
+                  type="button"
+                  onClick={handleQuickCreate}
+                  disabled={quickCreate.isPending}
+                  className="flex w-full items-center gap-2 rounded-md border border-line-2 px-3 py-2 text-left text-sm font-medium text-sky hover:bg-bg disabled:opacity-60"
+                >
+                  {quickCreate.isPending ? (
+                    <Loader2 className="h-4 w-4 shrink-0 animate-spin" />
+                  ) : (
+                    <Plus className="h-4 w-4 shrink-0" />
+                  )}
+                  <span className="truncate">
+                    {quickCreate.isPending ? 'Création…' : `Créer l'article « ${value.trim()} »`}
+                  </span>
+                </button>
+                {quickCreate.isError ? (
+                  <p className="mt-2 text-xs text-red-500">
+                    Création impossible. Réessayez ou passez par le catalogue.
+                  </p>
+                ) : null}
+              </div>
+            )
           ) : (
             <ul className="max-h-72 overflow-auto">
               {filteredOptions.map((product) => (

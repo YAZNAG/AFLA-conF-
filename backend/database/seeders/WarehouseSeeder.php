@@ -14,11 +14,8 @@ final class WarehouseSeeder extends Seeder
      * @var array<int, array{code: string, name: string, type: string, city: string, parent?: string}>
      */
     public const WAREHOUSES = [
-        ['code' => 'DEP-01', 'name' => 'Dépôt principal', 'type' => 'depot', 'city' => 'Casablanca'],
-        ['code' => 'DEP-02', 'name' => 'Dépôt secondaire', 'type' => 'depot', 'city' => 'Rabat'],
-        ['code' => 'POS-01', 'name' => 'Point de vente Agadir', 'type' => 'pos', 'city' => 'Agadir'],
-        ['code' => 'VEH-01', 'name' => 'Véhicule — Vendeur A', 'type' => 'vehicle', 'city' => 'Casablanca', 'parent' => 'DEP-01'],
-        ['code' => 'VEH-02', 'name' => 'Véhicule — Vendeur B', 'type' => 'vehicle', 'city' => 'Casablanca', 'parent' => 'DEP-01'],
+        ['code' => 'DEP-01', 'name' => 'Dépôt AFLA CONFIANCE', 'type' => 'depot', 'city' => 'Inezgane'],
+        ['code' => 'VEH-01', 'name' => 'Véhicule AFLA', 'type' => 'vehicle', 'city' => 'Inezgane', 'parent' => 'DEP-01'],
     ];
 
     public function run(): void

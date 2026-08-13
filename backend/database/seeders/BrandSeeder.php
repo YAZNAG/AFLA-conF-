@@ -25,7 +25,7 @@ final class BrandSeeder extends Seeder
         'TENGO', 'OVVO', 'LOZA', 'MEIDOU', 'PAVAREAL', 'VIDVIE', 'GERLAX', 'INKAX',
         'BAVIN', 'IP GOLD', 'KAKUSIGA', 'HIBRO', 'JIA YUE', 'NEWAY', 'REDINGTON',
         'DK', 'JBL', 'BEATS', 'SAMSUNG', 'XIAOMI', 'PANASONIC', 'SWISS', 'ALTEC',
-        'IGOUTECH', 'GENERIQUE',
+        'AFLA', 'GENERIQUE',
     ];
 
     public function run(): void

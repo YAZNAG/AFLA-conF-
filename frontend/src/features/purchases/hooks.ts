@@ -12,6 +12,7 @@ import {
   fetchBelowThresholdProducts,
   fetchPurchaseOrder,
   fetchPurchaseOrders,
+  quickCreateProduct,
   receivePurchaseOrder,
   searchProducts,
   sendPurchaseOrder,
@@ -178,6 +179,17 @@ export function useProductAutoComplete(search: string, warehouseId?: number) {
     // Garde les résultats précédents affichés pendant le chargement des suivants.
     placeholderData: keepPreviousData,
     staleTime: 60_000,
+  })
+}
+
+/** Création rapide d'un article introuvable, depuis l'autocomplétion. */
+export function useQuickCreateProduct() {
+  const queryClient = useQueryClient()
+  return useMutation<ProductOption, Error, string>({
+    mutationFn: (name) => quickCreateProduct(name),
+    // Invalide toutes les recherches en cache : le nouvel article doit
+    // apparaître dès la prochaine frappe.
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: PRODUCTS_KEY }),
   })
 }
 
