@@ -13,17 +13,6 @@
 @endsection
 
 @section('content')
-    {{-- Filigrane sur les brouillons : le bon peut être téléchargé avant
-         envoi pour relecture, mais il ne doit pas passer pour un bon
-         officiel. Placé en premier pour être peint sous le contenu. --}}
-    @if ($isDraft ?? false)
-        <div style="position: fixed; top: 320px; left: 0; right: 0; text-align: center;
-                    font-size: 68pt; font-weight: bold; letter-spacing: 14px;
-                    color: rgba(90, 100, 110, 0.14); z-index: -1;">
-            BROUILLON
-        </div>
-    @endif
-
     {{-- Fournisseur --}}
     <table class="address-table address-solo">
         <tr>
