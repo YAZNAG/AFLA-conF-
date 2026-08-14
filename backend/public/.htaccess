@@ -18,8 +18,22 @@
     RewriteCond %{REQUEST_URI} (.+)/$
     RewriteRule ^ %1 [L,R=301]
 
+    # Fichiers et dossiers existants servis tels quels (assets du build, storage)
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Laravel : API, cookie CSRF Sanctum, healthcheck
+    RewriteRule ^(api|sanctum|up)(/|$) index.php [L]
+
+    # SPA : en production le build React est copié dans public/ ; toute route
+    # non-Laravel retourne alors index.html. En dev (pas d'index.html), on
+    # garde le comportement Laravel standard.
+    RewriteCond %{DOCUMENT_ROOT}/index.html -f
+    RewriteRule ^ index.html [L]
+
     # Send Requests To Front Controller...
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L]
 </IfModule>
+
+DirectoryIndex index.html index.php
