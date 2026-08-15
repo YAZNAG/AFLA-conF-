@@ -2,7 +2,7 @@
 <!-- Écran de démarrage natif : logo blanc sur fond marine, identique au
      splash Flutter affiché juste après. La transition est invisible. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:drawable="@color/igoutech_navy" />
+    <item android:drawable="@color/afla_blue" />
     <item
         android:drawable="@drawable/ic_logo_foreground"
         android:gravity="center"

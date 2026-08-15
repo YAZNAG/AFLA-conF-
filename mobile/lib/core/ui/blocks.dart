@@ -10,32 +10,36 @@ class AppLogo extends StatelessWidget {
 
   final double size;
 
-  /// `true` sur fond marine : la pastille devient claire et l'icône marine.
+  /// `true` sur fond marine : pas d'ombre portée, le carton blanc suffit.
   final bool onDark;
 
   @override
   Widget build(BuildContext context) {
+    // Logo officiel AFLA CONFIANCE (format large) sur carton blanc arrondi,
+    // lisible sur fond clair comme sur fond marine.
     return Container(
-      width: size,
-      height: size,
-      alignment: Alignment.center,
+      width: size * 2.1,
+      padding: EdgeInsets.symmetric(
+        horizontal: size * 0.16,
+        vertical: size * 0.14,
+      ),
       decoration: BoxDecoration(
-        color: onDark ? Colors.white : AppTheme.navy,
-        borderRadius: BorderRadius.circular(size * 0.28),
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(size * 0.2),
         boxShadow: onDark
             ? null
             : [
                 BoxShadow(
-                  color: AppTheme.navy.withValues(alpha: 0.25),
+                  color: AppTheme.navy.withValues(alpha: 0.18),
                   blurRadius: 18,
                   offset: const Offset(0, 8),
                 ),
               ],
       ),
-      child: Icon(
-        Icons.inventory_2_rounded,
-        color: onDark ? AppTheme.navy : Colors.white,
-        size: size * 0.52,
+      child: Image.asset(
+        'assets/logo.png',
+        fit: BoxFit.contain,
+        semanticLabel: 'AFLA CONFIANCE',
       ),
     );
   }

@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
-/// Thème iGouTech : rouge de marque, encre presque noire, fond clair.
+/// Thème AFLA CONFIANCE : bleu du toit du logo, accent turquoise du glyphe,
+/// encre presque noire, fond clair.
 ///
-/// Les valeurs sont celles de la maquette UX validée (#E8112D et sa famille).
+/// Les valeurs sont relevées sur le logo officiel (papier à en-tête) :
+/// toit #2F79A9, glyphe turquoise #21A2B0.
 /// Les noms `navy` et `sky` sont conservés comme ALIAS : une centaine de
 /// références les utilisent déjà, les renommer d'un bloc n'apporterait rien
 /// et risquerait d'en manquer.
@@ -22,20 +24,23 @@ class AppTheme {
 
   // ── Couleurs de marque ───────────────────────────────────────────────────
 
-  /// Rouge de marque, relevé sur la maquette.
-  static const Color brand = Color(0xFFE8112D);
-  static const Color brandDeep = Color(0xFFC50E26);
-  static const Color brandLight = Color(0xFFFF3B4E);
-  static const Color brandSoft = Color(0xFFFEECEE);
+  /// Bleu de marque : le toit du logo AFLA CONFIANCE.
+  static const Color brand = Color(0xFF2F79A9);
+  static const Color brandDeep = Color(0xFF245E85);
+  static const Color brandLight = Color(0xFF4E9CCB);
+  static const Color brandSoft = Color(0xFFE9F2F8);
+
+  /// Turquoise d'accent : le glyphe du logo.
+  static const Color accent = Color(0xFF21A2B0);
 
   /// Encre : presque noire, pas bleutée.
   static const Color ink = Color(0xFF141416);
   static const Color inkSoft = Color(0xFF3A3A40);
 
-  // Alias hérités — pointent désormais sur la marque.
+  // Alias hérités — navy = bleu de marque, sky = turquoise d'accent.
   static const Color navy = brand;
   static const Color navyDeep = brandDeep;
-  static const Color sky = brand;
+  static const Color sky = accent;
   static const Color background = Color(0xFFF4F4F6);
 
   static const Color success = Color(0xFF0E9F6E);

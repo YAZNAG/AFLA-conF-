@@ -73,13 +73,13 @@ class _LoginScreenState extends State<LoginScreen> {
                     const Center(child: AppLogo(size: 88)),
                     const SizedBox(height: 24),
                     const Text(
-                      'IGOUTECH',
+                      'AFLA CONFIANCE',
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 32,
+                        fontSize: 24,
                         fontWeight: FontWeight.bold,
                         color: AppTheme.navy,
-                        letterSpacing: 3,
+                        letterSpacing: 2,
                       ),
                     ),
                     const SizedBox(height: 6),

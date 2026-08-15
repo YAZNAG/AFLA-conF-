@@ -204,7 +204,7 @@ class _HomeShellState extends State<HomeShell> {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: 16,
-        title: const Text('IGOUTECH', style: TextStyle(letterSpacing: 1.5)),
+        title: const Text('AFLA CONFIANCE', style: TextStyle(letterSpacing: 1.5)),
         actions: [
           PopupMenuButton<String>(
             icon: const Icon(Icons.more_vert),

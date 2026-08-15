@@ -1,16 +1,16 @@
-# Génère les deux APK IGOUTECH liés au serveur de production.
+# Génère les deux APK AFLA CONFIANCE liés au serveur de production.
 #
-#   .\build-apk.ps1                      → serveur https://igoutech.optizaworks.com
+#   .\build-apk.ps1                      → serveur https://afla.coneke.ma
 #   .\build-apk.ps1 -ApiUrl "http://192.168.1.10:8001/api/v1"   → serveur local
 #
 # Les APK sont copiés dans .\apk\ :
-#   IGOUTECH-Admin.apk        (profil direction, navigation complète)
-#   IGOUTECH-Responsable.apk  (profil responsable d'un lieu)
+#   AFLA-Admin.apk        (profil direction, navigation complète)
+#   AFLA-Responsable.apk  (profil responsable d'un lieu)
 #
 # Le profil ne donne aucun droit : les permissions viennent toujours du serveur.
 
 param(
-    [string]$ApiUrl = "https://igoutech.optizaworks.com/api/v1"
+    [string]$ApiUrl = "https://afla.coneke.ma/api/v1"
 )
 
 $ErrorActionPreference = "Stop"
@@ -26,8 +26,8 @@ Write-Host "== Analyse ==" -ForegroundColor Cyan
 if ($LASTEXITCODE -ne 0) { throw "flutter analyze a échoué — build annulé." }
 
 foreach ($profile in @(
-    @{ Name = "admin";   File = "IGOUTECH-Admin.apk" },
-    @{ Name = "manager"; File = "IGOUTECH-Responsable.apk" }
+    @{ Name = "admin";   File = "AFLA-Admin.apk" },
+    @{ Name = "manager"; File = "AFLA-Responsable.apk" }
 )) {
     Write-Host "== APK profil $($profile.Name) → $ApiUrl ==" -ForegroundColor Cyan
     & $flutter build apk --release `

@@ -134,7 +134,7 @@ class UpdateService {
     }
 
     final dossier = await getTemporaryDirectory();
-    final chemin = '${dossier.path}/igoutech-${release.version}.apk';
+    final chemin = '${dossier.path}/afla-${release.version}.apk';
     final fichier = File(chemin);
 
     // Un téléchargement interrompu laisse un fichier tronqué que

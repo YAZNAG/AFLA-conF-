@@ -24,7 +24,7 @@ class IgoutechApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => AuthProvider()..init()),
       ],
       child: MaterialApp(
-        title: 'IGOUTECH',
+        title: 'AFLA CONFIANCE',
         debugShowCheckedModeBanner: false,
         navigatorKey: appNavigatorKey,
         // L'application est conçue pour un usage en extérieur, souvent en
@@ -86,12 +86,12 @@ class SplashScreen extends StatelessWidget {
                 AppLogo(size: 96, onDark: true),
                 SizedBox(height: 24),
                 Text(
-                  'IGOUTECH',
+                  'AFLA CONFIANCE',
                   style: TextStyle(
                     color: Colors.white,
-                    fontSize: 32,
+                    fontSize: 24,
                     fontWeight: FontWeight.bold,
-                    letterSpacing: 3,
+                    letterSpacing: 2,
                   ),
                 ),
                 SizedBox(height: 6),

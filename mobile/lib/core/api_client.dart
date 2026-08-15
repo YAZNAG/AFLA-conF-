@@ -41,7 +41,7 @@ class ApiClient {
 
   static final ApiClient instance = ApiClient._();
 
-  static const String _tokenKey = 'igoutech_token';
+  static const String _tokenKey = 'afla_token';
 
   final FlutterSecureStorage _storage = const FlutterSecureStorage();
 
