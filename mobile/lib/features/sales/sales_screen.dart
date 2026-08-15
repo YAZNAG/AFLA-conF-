@@ -42,6 +42,32 @@ Future<void> downloadSalePdf(
   }
 }
 
+/// Télécharge et ouvre le bon de livraison (bon de sortie) d'une vente.
+Future<void> downloadSaleExitPdf(
+  BuildContext context,
+  int saleId,
+  String reference,
+) async {
+  final messenger = ScaffoldMessenger.of(context);
+  try {
+    final res = await ApiClient.instance.dio.get<List<int>>(
+      '/sales/$saleId/exit-pdf',
+      options: Options(responseType: ResponseType.bytes),
+    );
+    final dir = await getApplicationDocumentsDirectory();
+    final safeName = reference.replaceAll(RegExp(r'[^\w\-]'), '_');
+    final file =
+        File('${dir.path}${Platform.pathSeparator}${safeName}_BL.pdf');
+    await file.writeAsBytes(res.data ?? const []);
+    await OpenFilex.open(file.path);
+  } catch (e) {
+    showErrorSnack(
+      messenger,
+      'Téléchargement impossible : ${friendlyError(e)}',
+    );
+  }
+}
+
 /// Liste des ventes (factures) : GET /sales?type=invoice.
 class SalesScreen extends StatefulWidget {
   const SalesScreen({super.key});
@@ -269,6 +295,8 @@ class _SalesScreenState extends State<SalesScreen> {
             sale: sale,
             downloading: _downloadingId == sale.id,
             onDownload: () => _download(sale),
+            onDownloadBL: () =>
+                downloadSaleExitPdf(context, sale.id, sale.reference),
             paying: _payingId == sale.id,
             onPay: canRecordPayment && sale.isSettleable
                 ? () => _openPayment(sale)
@@ -285,6 +313,7 @@ class _SaleTile extends StatelessWidget {
     required this.sale,
     required this.downloading,
     required this.onDownload,
+    required this.onDownloadBL,
     required this.paying,
     this.onPay,
   });
@@ -292,6 +321,9 @@ class _SaleTile extends StatelessWidget {
   final SaleSummary sale;
   final bool downloading;
   final VoidCallback onDownload;
+
+  /// Bon de livraison (bon de sortie valorisé ou non selon le serveur).
+  final VoidCallback onDownloadBL;
   final bool paying;
 
   /// `null` quand le règlement n'est pas possible (permission, vente au
@@ -388,13 +420,26 @@ class _SaleTile extends StatelessWidget {
                               ),
                             ),
                           )
-                        : IconButton(
-                            icon: const Icon(
-                              Icons.picture_as_pdf_outlined,
-                              color: AppTheme.sky,
-                            ),
-                            tooltip: 'Télécharger la facture',
-                            onPressed: onDownload,
+                        : Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              IconButton(
+                                icon: const Icon(
+                                  Icons.local_shipping_outlined,
+                                  color: AppTheme.textMuted,
+                                ),
+                                tooltip: 'Bon de livraison',
+                                onPressed: onDownloadBL,
+                              ),
+                              IconButton(
+                                icon: const Icon(
+                                  Icons.picture_as_pdf_outlined,
+                                  color: AppTheme.sky,
+                                ),
+                                tooltip: 'Télécharger la facture',
+                                onPressed: onDownload,
+                              ),
+                            ],
                           ),
                   ],
                 ),

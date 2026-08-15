@@ -5,6 +5,7 @@ declare(strict_types=1);
 use App\Http\Controllers\Api\V1\AlertController;
 use App\Http\Controllers\Api\V1\AuditController;
 use App\Http\Controllers\Api\V1\BackupController;
+use App\Http\Controllers\Api\V1\BankAccountController;
 use App\Http\Controllers\Api\V1\BrandController;
 use App\Http\Controllers\Api\V1\CashSessionController;
 use App\Http\Controllers\Api\V1\AppReleaseController;
@@ -314,6 +315,13 @@ Route::prefix('v1')->group(function () {
         Route::get('customers/{customer}/overview', [CustomerController::class, 'overview'])->middleware('can:customer.view');
 
         // Caisse — sessions
+        // Comptes bancaires — suivi hors caisse (dépôts, chèques, virements)
+        Route::get('bank-accounts', [BankAccountController::class, 'index'])->middleware('can:bank.view');
+        Route::post('bank-accounts', [BankAccountController::class, 'store'])->middleware('can:bank.manage');
+        Route::put('bank-accounts/{bankAccount}', [BankAccountController::class, 'update'])->middleware('can:bank.manage');
+        Route::get('bank-accounts/{bankAccount}/transactions', [BankAccountController::class, 'transactions'])->middleware('can:bank.view');
+        Route::post('bank-accounts/{bankAccount}/transactions', [BankAccountController::class, 'storeTransaction'])->middleware('can:bank.manage');
+
         Route::get('cash-sessions', [CashSessionController::class, 'index'])->middleware('can:cash.manage');
         Route::get('cash-sessions/current', [CashSessionController::class, 'current'])->middleware('can:payment.create');
         Route::post('cash-sessions/open', [CashSessionController::class, 'open'])->middleware('can:cash.open');

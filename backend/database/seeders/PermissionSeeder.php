@@ -97,6 +97,8 @@ final class PermissionSeeder extends Seeder
         ['name' => 'payment.view', 'module' => 'payments', 'display_name' => 'Consulter les encaissements'],
         ['name' => 'payment.create', 'module' => 'payments', 'display_name' => 'Enregistrer un encaissement'],
         ['name' => 'cash.manage', 'module' => 'payments', 'display_name' => 'Gérer la caisse (ouverture / clôture)'],
+        ['name' => 'bank.view', 'module' => 'bank', 'display_name' => 'Voir les comptes bancaires'],
+        ['name' => 'bank.manage', 'module' => 'bank', 'display_name' => 'Gérer les comptes bancaires'],
 
         // Charges
         ['name' => 'expense.create', 'module' => 'expenses', 'display_name' => 'Créer une charge'],

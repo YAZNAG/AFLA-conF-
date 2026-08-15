@@ -5,17 +5,27 @@ import '../../core/auth_provider.dart';
 import '../../core/theme.dart';
 import '../../core/widgets.dart';
 import '../../models/warehouse.dart';
+import '../bank/bank_screen.dart';
+import '../cash/cash_screen.dart';
 import '../credits/credits_screen.dart';
 import '../customers/customers_screen.dart';
+import '../dashboard/dashboard_screen.dart';
 import '../expenses/expenses_screen.dart';
 import '../inventory/inventories_screen.dart';
+import '../payments/payments_screen.dart';
 import '../pricing/pricing_screen.dart';
+import '../purchases/goods_receipts_screen.dart';
+import '../purchases/purchase_orders_screen.dart';
+import '../quotes/quotes_screen.dart';
+import '../reports/reports_screen.dart';
 import '../sales/sales_screen.dart';
 import '../shared/warehouse_scope.dart';
 import '../stock/customer_return_screen.dart';
 import '../stock/stock_entries_screen.dart';
 import '../stock/stock_exits_screen.dart';
 import '../stock/stock_screen.dart';
+import '../suppliers/supplier_credits_screen.dart';
+import '../suppliers/suppliers_screen.dart';
 
 /// Description d'un module de l'accueil.
 class _Module {
@@ -106,7 +116,7 @@ class _HomeShellState extends State<HomeShell> {
       ],
     ),
     _Section(
-      title: 'Commerce',
+      title: 'Ventes & clients',
       color: AppTheme.accentCommerce,
       modules: [
         _Module(
@@ -117,8 +127,15 @@ class _HomeShellState extends State<HomeShell> {
           builder: (_) => const CustomersScreen(),
         ),
         _Module(
-          title: 'Ventes',
-          subtitle: 'Facturer et encaisser',
+          title: 'Devis',
+          subtitle: 'Chiffrer puis convertir en vente',
+          icon: Icons.request_quote_rounded,
+          permission: 'sale.create',
+          builder: (_) => const QuotesScreen(),
+        ),
+        _Module(
+          title: 'Factures',
+          subtitle: 'Facturer, encaisser, bon de livraison',
           icon: Icons.point_of_sale_rounded,
           permission: 'sale.create',
           builder: (_) => const SalesScreen(),
@@ -133,15 +150,90 @@ class _HomeShellState extends State<HomeShell> {
       ],
     ),
     _Section(
-      title: 'Gestion',
+      title: 'Achats & fournisseurs',
+      color: AppTheme.brand,
+      modules: [
+        _Module(
+          title: 'Fournisseurs',
+          subtitle: 'Fiches et coordonnées',
+          icon: Icons.local_shipping_rounded,
+          permission: 'supplier.view',
+          builder: (_) => const SuppliersScreen(),
+        ),
+        _Module(
+          title: 'Bons de commande',
+          subtitle: 'Commander et suivre les livraisons',
+          icon: Icons.assignment_rounded,
+          permission: 'purchase.view',
+          builder: (_) => const PurchaseOrdersScreen(),
+        ),
+        _Module(
+          title: 'Bons de réception',
+          subtitle: 'Marchandise reçue et montants',
+          icon: Icons.move_to_inbox_rounded,
+          permission: 'receipt.view',
+          builder: (_) => const GoodsReceiptsScreen(),
+        ),
+        _Module(
+          title: 'Crédits fournisseurs',
+          subtitle: 'Régler ce que l\'on doit',
+          icon: Icons.account_balance_wallet_rounded,
+          permission: 'receipt.view',
+          builder: (_) => const SupplierCreditsScreen(),
+        ),
+      ],
+    ),
+    _Section(
+      title: 'Trésorerie',
       color: AppTheme.accentAdmin,
       modules: [
+        _Module(
+          title: 'Caisse',
+          subtitle: 'Sessions, fond de caisse, clôture',
+          icon: Icons.point_of_sale_outlined,
+          permission: 'cash.manage',
+          builder: (_) => const CashScreen(),
+        ),
+        _Module(
+          title: 'Compte bancaire',
+          subtitle: 'Solde, dépôts et mouvements par lieu',
+          icon: Icons.account_balance_rounded,
+          permission: 'bank.view',
+          builder: (_) => const BankScreen(),
+        ),
+        _Module(
+          title: 'Règlements & chèques',
+          subtitle: 'Encaissements et portefeuille',
+          icon: Icons.payments_rounded,
+          permission: 'payment.view',
+          builder: (_) => const PaymentsScreen(),
+        ),
         _Module(
           title: 'Charges',
           subtitle: 'Saisir les dépenses du lieu',
           icon: Icons.receipt_long_rounded,
           permission: 'expense.create',
           builder: (_) => const ExpensesScreen(),
+        ),
+      ],
+    ),
+    _Section(
+      title: 'Pilotage',
+      color: AppTheme.sky,
+      modules: [
+        _Module(
+          title: 'Tableau de bord',
+          subtitle: 'La journée et le mois en un coup d\'œil',
+          icon: Icons.dashboard_rounded,
+          permission: 'stock.view',
+          builder: (_) => const DashboardScreen(),
+        ),
+        _Module(
+          title: 'Rapports',
+          subtitle: 'Journaux quotidiens et mensuels par lieu',
+          icon: Icons.insights_rounded,
+          permission: 'stock.view',
+          builder: (_) => const ReportsScreen(),
         ),
         _Module(
           title: 'Tarifs',
