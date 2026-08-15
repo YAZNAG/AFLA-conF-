@@ -11,6 +11,7 @@ import '../../core/auth_provider.dart';
 import '../../core/theme.dart';
 import '../../core/widgets.dart';
 import 'purchase_order_detail_screen.dart';
+import 'purchase_order_form_screen.dart';
 
 /// Libellé + couleur d'un statut de bon de commande.
 (String, Color) purchaseStatusBadge(String? code, String? name) =>
@@ -174,6 +175,20 @@ class _PurchaseOrdersScreenState extends State<PurchaseOrdersScreen> {
 
     return Scaffold(
       appBar: AppBar(title: const Text('Bons de commande')),
+      floatingActionButton: context.watch<AuthProvider>().can('purchase.create')
+          ? FloatingActionButton.extended(
+              onPressed: () async {
+                final created = await Navigator.of(context).push<bool>(
+                  MaterialPageRoute(
+                    builder: (_) => const PurchaseOrderFormScreen(),
+                  ),
+                );
+                if (created == true) _load(reset: true);
+              },
+              icon: const Icon(Icons.add),
+              label: const Text('Nouveau bon'),
+            )
+          : null,
       body: Column(
         children: [
           SizedBox(

@@ -194,9 +194,91 @@ class _DashboardScreenState extends State<DashboardScreen> {
         physics: const AlwaysScrollableScrollPhysics(),
         padding: const EdgeInsets.only(top: 8, bottom: 32),
         children: [
+          _buildHero(),
           _buildIndicators(data.summary),
           _buildValuationSection(),
           _buildTopProducts(data.stock),
+        ],
+      ),
+    );
+  }
+
+  /// Bandeau « activité du jour » aux couleurs AFLA : le chiffre que la
+  /// direction vient chercher en premier, lisible d'un coup d'œil.
+  Widget _buildHero() {
+    if (_salesToday == null && _salesMonth == null) {
+      return const SizedBox.shrink();
+    }
+
+    return Container(
+      margin: const EdgeInsets.fromLTRB(12, 4, 12, 4),
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          colors: [AppTheme.brandDeep, AppTheme.brand],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        borderRadius: BorderRadius.circular(18),
+        boxShadow: [
+          BoxShadow(
+            color: AppTheme.brandDeep.withValues(alpha: 0.3),
+            blurRadius: 14,
+            offset: const Offset(0, 6),
+          ),
+        ],
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text(
+                  'VENTES DU JOUR',
+                  style: TextStyle(
+                    color: Colors.white70,
+                    fontSize: 11,
+                    fontWeight: FontWeight.bold,
+                    letterSpacing: 1.4,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  formatMoney(_salesToday ?? 0),
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 30,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                if (_salesMonth != null) ...[
+                  const SizedBox(height: 10),
+                  Text(
+                    'Mois : ${formatMoney(_salesMonth)}'
+                    '${_collectedMonth != null ? '   ·   Encaissé : ${formatMoney(_collectedMonth)}' : ''}',
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 13,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+          Container(
+            width: 54,
+            height: 54,
+            decoration: BoxDecoration(
+              color: Colors.white.withValues(alpha: 0.15),
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: const Icon(
+              Icons.trending_up_rounded,
+              color: Colors.white,
+              size: 30,
+            ),
+          ),
         ],
       ),
     );
@@ -217,23 +299,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
         value: formatQuantity(summary.totalUnits),
         color: AppTheme.sky,
       ),
-      if (_salesToday != null)
-        _IndicatorCard(
-          icon: Icons.today_outlined,
-          label: 'Ventes du jour',
-          value: formatMoney(_salesToday),
-          color: AppTheme.success,
-        ),
-      if (_salesMonth != null)
-        _IndicatorCard(
-          icon: Icons.calendar_month_outlined,
-          label: 'Ventes du mois',
-          value: formatMoney(_salesMonth),
-          hint: _collectedMonth == null
-              ? null
-              : 'Encaissé ${formatMoney(_collectedMonth)}',
-          color: AppTheme.success,
-        ),
       if (_customerDue != null)
         _IndicatorCard(
           icon: Icons.request_quote_outlined,

@@ -5,7 +5,9 @@ import '../../core/api_client.dart';
 import '../../core/auth_provider.dart';
 import '../../core/theme.dart';
 import '../../core/widgets.dart';
+import 'purchase_order_form_screen.dart';
 import 'purchase_orders_screen.dart';
+import 'receive_purchase_order_screen.dart';
 
 /// Détail d'un bon de commande : lignes + actions selon le statut.
 /// Actions : envoyer, approuver, annuler, PDF (la réception détaillée se fait
@@ -200,17 +202,45 @@ class _PurchaseOrderDetailScreenState extends State<PurchaseOrderDetailScreen> {
                             onPressed: () => _action('Annuler', 'cancel',
                                 color: AppTheme.danger),
                           ),
-                        if (order['can_receive'] == true)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 8),
-                            child: Text(
-                              'La réception (quantités + prix) se saisit sur '
-                              'l\'application web.',
-                              style: TextStyle(
-                                fontSize: 12,
-                                color: Colors.grey.shade600,
-                              ),
-                            ),
+                        if (order['can_receive'] == true &&
+                            auth.can('receipt.create'))
+                          _ActionButton(
+                            icon: Icons.move_to_inbox_rounded,
+                            label: 'Réceptionner la marchandise',
+                            color: AppTheme.brand,
+                            onPressed: () async {
+                              final received =
+                                  await Navigator.of(context).push<bool>(
+                                MaterialPageRoute(
+                                  builder: (_) => ReceivePurchaseOrderScreen(
+                                      order: order),
+                                ),
+                              );
+                              if (received == true) {
+                                _changed = true;
+                                _load();
+                              }
+                            },
+                          ),
+                        if ((order['status'] as Map?)?['code'] == 'draft' &&
+                            auth.can('purchase.create'))
+                          _ActionButton(
+                            icon: Icons.edit_rounded,
+                            label: 'Modifier le bon',
+                            color: AppTheme.navy,
+                            onPressed: () async {
+                              final edited =
+                                  await Navigator.of(context).push<bool>(
+                                MaterialPageRoute(
+                                  builder: (_) =>
+                                      PurchaseOrderFormScreen(order: order),
+                                ),
+                              );
+                              if (edited == true) {
+                                _changed = true;
+                                _load();
+                              }
+                            },
                           ),
                       ],
                     ],

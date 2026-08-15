@@ -19,6 +19,7 @@ class ProductPickerField extends StatefulWidget {
     required this.onSelected,
     this.warehouseId,
     this.hintText = 'Ajouter un article (nom, référence)…',
+    this.allowQuickCreate = false,
   });
 
   final ValueChanged<Product> onSelected;
@@ -26,6 +27,10 @@ class ProductPickerField extends StatefulWidget {
   /// Renseigné : les résultats portent le stock du lieu (`current_stock`).
   final int? warehouseId;
   final String hintText;
+
+  /// `true` : quand la recherche ne trouve rien, propose de créer l'article
+  /// à la volée (POST /products/quick — SKU auto, catégorie DIVERS).
+  final bool allowQuickCreate;
 
   @override
   State<ProductPickerField> createState() => _ProductPickerFieldState();
@@ -38,6 +43,10 @@ class _ProductPickerFieldState extends State<ProductPickerField> {
 
   List<Product> _results = [];
   bool _searching = false;
+  bool _creating = false;
+
+  /// Dernière recherche restée sans résultat (alimente la création rapide).
+  String _emptyQuery = '';
 
   /// Jeton anti-course : seule la dernière recherche lancée est affichée.
   int _requestId = 0;
@@ -76,6 +85,7 @@ class _ProductPickerFieldState extends State<ProductPickerField> {
       setState(() {
         _results =
             data.map((e) => Product.fromJson(e as Map<String, dynamic>)).toList();
+        _emptyQuery = _results.isEmpty ? query : '';
         _searching = false;
       });
     } catch (e) {
@@ -87,8 +97,31 @@ class _ProductPickerFieldState extends State<ProductPickerField> {
 
   void _select(Product product) {
     _controller.clear();
-    setState(() => _results = []);
+    setState(() {
+      _results = [];
+      _emptyQuery = '';
+    });
     widget.onSelected(product);
+  }
+
+  Future<void> _quickCreate() async {
+    final name = _emptyQuery;
+    if (name.isEmpty || _creating) return;
+    setState(() => _creating = true);
+    try {
+      final res = await _api.dio.post<Map<String, dynamic>>(
+        '/products/quick',
+        data: {'name': name},
+      );
+      final data = res.data!['data'] as Map<String, dynamic>;
+      if (!mounted) return;
+      setState(() => _creating = false);
+      _select(Product.fromJson(data));
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _creating = false);
+      showErrorSnack(ScaffoldMessenger.of(context), friendlyError(e));
+    }
   }
 
   @override
@@ -115,6 +148,33 @@ class _ProductPickerFieldState extends State<ProductPickerField> {
                 : null,
           ),
         ),
+        if (widget.allowQuickCreate &&
+            _results.isEmpty &&
+            _emptyQuery.isNotEmpty &&
+            !_searching)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: OutlinedButton.icon(
+              onPressed: _creating ? null : _quickCreate,
+              style: OutlinedButton.styleFrom(
+                foregroundColor: AppTheme.sky,
+                side: const BorderSide(color: AppTheme.sky),
+                minimumSize: const Size(double.infinity, 46),
+              ),
+              icon: _creating
+                  ? const SizedBox(
+                      width: 16,
+                      height: 16,
+                      child: CircularProgressIndicator(strokeWidth: 2),
+                    )
+                  : const Icon(Icons.add_circle_outline, size: 20),
+              label: Text(
+                'Créer l\'article « $_emptyQuery »',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+          ),
         if (_results.isNotEmpty)
           ConstrainedBox(
             constraints: const BoxConstraints(maxHeight: 300),

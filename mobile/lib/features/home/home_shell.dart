@@ -5,8 +5,11 @@ import '../../core/auth_provider.dart';
 import '../../core/theme.dart';
 import '../../core/widgets.dart';
 import '../../models/warehouse.dart';
+import '../admin/users_screen.dart';
+import '../alerts/alerts_screen.dart';
 import '../bank/bank_screen.dart';
 import '../cash/cash_screen.dart';
+import '../catalog/products_screen.dart';
 import '../credits/credits_screen.dart';
 import '../customers/customers_screen.dart';
 import '../dashboard/dashboard_screen.dart';
@@ -26,6 +29,7 @@ import '../stock/stock_exits_screen.dart';
 import '../stock/stock_screen.dart';
 import '../suppliers/supplier_credits_screen.dart';
 import '../suppliers/suppliers_screen.dart';
+import '../transfers/transfer_requests_screen.dart';
 
 /// Description d'un module de l'accueil.
 class _Module {
@@ -112,6 +116,20 @@ class _HomeShellState extends State<HomeShell> {
           icon: Icons.assignment_return_rounded,
           permission: 'stock.entry',
           builder: (_) => const CustomerReturnScreen(),
+        ),
+        _Module(
+          title: 'Articles',
+          subtitle: 'Créer et modifier le catalogue',
+          icon: Icons.category_rounded,
+          permission: 'product.view',
+          builder: (_) => const ProductsScreen(),
+        ),
+        _Module(
+          title: 'Transferts',
+          subtitle: 'Déplacer du stock entre lieux',
+          icon: Icons.swap_horiz_rounded,
+          permission: 'transfer.request',
+          builder: (_) => const TransferRequestsScreen(),
         ),
       ],
     ),
@@ -236,11 +254,31 @@ class _HomeShellState extends State<HomeShell> {
           builder: (_) => const ReportsScreen(),
         ),
         _Module(
+          title: 'Alertes',
+          subtitle: 'Stock sous seuil et anomalies',
+          icon: Icons.notifications_active_rounded,
+          permission: 'report.consolidated',
+          builder: (_) => const AlertsScreen(),
+        ),
+        _Module(
           title: 'Tarifs',
           subtitle: 'Prix détail, demi-gros et gros',
           icon: Icons.sell_rounded,
           permission: 'price.view',
           builder: (_) => const PricingScreen(),
+        ),
+      ],
+    ),
+    _Section(
+      title: 'Administration',
+      color: AppTheme.danger,
+      modules: [
+        _Module(
+          title: 'Utilisateurs',
+          subtitle: 'Comptes, rôles et permissions',
+          icon: Icons.manage_accounts_rounded,
+          permission: 'user.view',
+          builder: (_) => const UsersScreen(),
         ),
       ],
     ),
