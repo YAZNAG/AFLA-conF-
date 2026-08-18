@@ -1,0 +1,306 @@
+[
+ {
+  "name": "COMARBOIS",
+  "if": "1621015",
+  "ice": "001534938000021",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 32868.0
+ },
+ {
+  "name": "KHALID UNIVER PLAS",
+  "if": "66115089",
+  "ice": "003585690000033",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 1252.3
+ },
+ {
+  "name": "SICOTREM",
+  "if": "1680131",
+  "ice": "001526262000018",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 54400.0
+ },
+ {
+  "name": "WASSIM",
+  "if": "48500801",
+  "ice": "002663086000062",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 14200.0
+ },
+ {
+  "name": "OUARGHA FER",
+  "if": "76142728",
+  "ice": "001530732000093",
+  "nature": "mat construction",
+  "nb": 8,
+  "ttc": 49235.9
+ },
+ {
+  "name": "ECOPOL",
+  "if": "20729157",
+  "ice": "001857976000041",
+  "nature": "mat construction",
+  "nb": 3,
+  "ttc": 19520.0
+ },
+ {
+  "name": "ANIR BOIS",
+  "if": "6949156",
+  "ice": "001518728000027",
+  "nature": "mat construction",
+  "nb": 7,
+  "ttc": 27685.0
+ },
+ {
+  "name": "BRICOMA",
+  "if": "1033085",
+  "ice": "001526463000023",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 837.0
+ },
+ {
+  "name": "DIMA SOUSS",
+  "if": "76141288",
+  "ice": "001518657000004",
+  "nature": "mat construction",
+  "nb": 3,
+  "ttc": 9117.0
+ },
+ {
+  "name": "AUJEMAT",
+  "if": "40482162",
+  "ice": "000099019000001",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 1150.0
+ },
+ {
+  "name": "TASSILA MATERIAUX",
+  "if": "50289311",
+  "ice": "002803917000025",
+  "nature": "mat construction",
+  "nb": 13,
+  "ttc": 16030.5
+ },
+ {
+  "name": "TOP SUD",
+  "if": "6949398",
+  "ice": "001518593000083",
+  "nature": "mat construction",
+  "nb": 6,
+  "ttc": 6422.88
+ },
+ {
+  "name": "GOUMGHAR",
+  "if": "6950345",
+  "ice": "001465303000015",
+  "nature": "mat construction",
+  "nb": 5,
+  "ttc": 10570.26
+ },
+ {
+  "name": "ELIGH NEGOCE",
+  "if": "6950400",
+  "ice": "001518626000065",
+  "nature": "mat construction",
+  "nb": 3,
+  "ttc": 1905.67
+ },
+ {
+  "name": "ELEPS",
+  "if": "76148004",
+  "ice": "001494803000079",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 1321.0
+ },
+ {
+  "name": "ASTRA SOUSS",
+  "if": "50526598",
+  "ice": "002904503000009",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 4070.0
+ },
+ {
+  "name": "NOUH CERAME",
+  "if": "76146243",
+  "ice": "000076458000085",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 489.6
+ },
+ {
+  "name": "HAFIDI",
+  "if": "48521187",
+  "ice": "002699233000010",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 3023.0
+ },
+ {
+  "name": "IDAOUSLI",
+  "if": "40188898",
+  "ice": "000519744000096",
+  "nature": "mat construction",
+  "nb": 4,
+  "ttc": 5510.26
+ },
+ {
+  "name": "COMEMAC",
+  "if": "40131461",
+  "ice": "001437971000003",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 375.0
+ },
+ {
+  "name": "KAPO MAROC",
+  "if": "1620863",
+  "ice": "001527328000045",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 800.0
+ },
+ {
+  "name": "AZBROC",
+  "if": "76146262",
+  "ice": "000076462000074",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 4655.0
+ },
+ {
+  "name": "OMS",
+  "if": "14445287",
+  "ice": "000162169000017",
+  "nature": "mat construction",
+  "nb": 3,
+  "ttc": 3500.0
+ },
+ {
+  "name": "GRIAGE",
+  "if": "53697564",
+  "ice": "003214417000036",
+  "nature": "mat construction",
+  "nb": 3,
+  "ttc": 19925.0
+ },
+ {
+  "name": "NEXLIGHT",
+  "if": "50182125",
+  "ice": "002739059000050",
+  "nature": "mat construction",
+  "nb": 13,
+  "ttc": 14762.0
+ },
+ {
+  "name": "DISTRAL",
+  "if": "6140394",
+  "ice": "000069642000011",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 9670.869999999999
+ },
+ {
+  "name": "KHALID UNIVERS",
+  "if": "66115089",
+  "ice": "003585690000033",
+  "nature": "mat construction",
+  "nb": 5,
+  "ttc": 6523.8
+ },
+ {
+  "name": "FOGESUD",
+  "if": "6991779",
+  "ice": "000086112000066",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 4000.0
+ },
+ {
+  "name": "BENSI MATERIAUX",
+  "if": "6900584",
+  "ice": "001534696000056",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 2000.0
+ },
+ {
+  "name": "OPTIMA CHIMIE",
+  "if": "1085612",
+  "ice": "000204969000075",
+  "nature": "mat construction",
+  "nb": 4,
+  "ttc": 16320.0
+ },
+ {
+  "name": "FERMAT",
+  "if": "40171403",
+  "ice": "001439585000075",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 1700.0
+ },
+ {
+  "name": "VIS AIT MELLOUL",
+  "if": "76141551",
+  "ice": "001557019000093",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 1645.0
+ },
+ {
+  "name": "PNEUS ABDELAZIZ",
+  "if": "6926040",
+  "ice": "001536768000081",
+  "nature": "ENTRETIEN",
+  "nb": 1,
+  "ttc": 1400.0
+ },
+ {
+  "name": "STT",
+  "if": "6900466",
+  "ice": "001529880000011",
+  "nature": "mat construction",
+  "nb": 2,
+  "ttc": 4510.0
+ },
+ {
+  "name": "SODISLAY",
+  "if": "60209705",
+  "ice": "003446937000030",
+  "nature": "mat construction",
+  "nb": 3,
+  "ttc": 6159.0
+ },
+ {
+  "name": "CENTRE GENERALE",
+  "if": "6900757",
+  "ice": "001536726000051",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 4323.6
+ },
+ {
+  "name": "ELECTROPLANET",
+  "if": "40189465",
+  "ice": "001531201000040",
+  "nature": "mat construction",
+  "nb": 1,
+  "ttc": 14179.0
+ },
+ {
+  "name": "JOULY FILAHA",
+  "if": "68665795",
+  "ice": "003807299000035",
+  "nature": "mat construction",
+  "nb": 7,
+  "ttc": 34309.8
+ }
+]

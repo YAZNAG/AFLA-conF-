@@ -1,0 +1,2424 @@
+[
+ {
+  "file": "01-01 GALINA",
+  "number": "26FA01-01",
+  "date": "2026-01-16",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation défaut de disjoncteur du groupe électrogène et mise en service",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 1500.0,
+    "total": 1500.0
+   }
+  ],
+  "total_ht": 1500.0,
+  "tva_rate": 0.2,
+  "total_tva": 300.0,
+  "total_ttc": 1800.0,
+  "net_a_payer": 1500.0
+ },
+ {
+  "file": "01-02 ORALIA",
+  "number": "26FA01-02",
+  "date": "2026-01-18",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation défaut vanne électrique balance, changement de Discontacteur",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 600.0,
+    "total": 600.0
+   }
+  ],
+  "total_ht": 600.0,
+  "tva_rate": 0.2,
+  "total_tva": 120.0,
+  "total_ttc": 720.0,
+  "net_a_payer": 600.0
+ },
+ {
+  "file": "01-03 BIS BATISPHERE",
+  "number": "26FA01-03BIS",
+  "date": "2026-01-18",
+  "client": "BATISPHERE",
+  "lines": [
+   {
+    "ref": "",
+    "description": "POLYSYERNE 5CM",
+    "qty": 20.0,
+    "unit": "M3",
+    "unit_price": 308.33,
+    "total": 6166.599999999999
+   },
+   {
+    "ref": "",
+    "description": "POUDRE ROUGE",
+    "qty": 25.0,
+    "unit": "KG",
+    "unit_price": 18.0,
+    "total": 450.0
+   },
+   {
+    "ref": "",
+    "description": "FIL D'ATTACHE",
+    "qty": 1500.0,
+    "unit": "KG",
+    "unit_price": 13.33,
+    "total": 19995.0
+   },
+   {
+    "ref": "",
+    "description": "POINTE 06",
+    "qty": 200.0,
+    "unit": "KG",
+    "unit_price": 12.5,
+    "total": 2500.0
+   },
+   {
+    "ref": "",
+    "description": "POINTE 10",
+    "qty": 500.0,
+    "unit": "KG",
+    "unit_price": 12.5,
+    "total": 6250.0
+   },
+   {
+    "ref": "",
+    "description": "FORET DE BETON 10X400",
+    "qty": 10.0,
+    "unit": "KG",
+    "unit_price": 45.0,
+    "total": 450.0
+   },
+   {
+    "ref": "",
+    "description": "FORET DE BETON 12X400",
+    "qty": 10.0,
+    "unit": "Unité",
+    "unit_price": 50.0,
+    "total": 500.0
+   },
+   {
+    "ref": "",
+    "description": "FORET DE BETON 14X400",
+    "qty": 10.0,
+    "unit": "Unité",
+    "unit_price": 55.0,
+    "total": 550.0
+   },
+   {
+    "ref": "",
+    "description": "FORET DE BETON 16X400",
+    "qty": 10.0,
+    "unit": "Unité",
+    "unit_price": 60.0,
+    "total": 600.0
+   },
+   {
+    "ref": "",
+    "description": "DISQUE DE FER 230X1,9",
+    "qty": 100.0,
+    "unit": "Unité",
+    "unit_price": 14.0,
+    "total": 1400.0
+   },
+   {
+    "ref": "",
+    "description": "HUILE DECOFFRAGE",
+    "qty": 215.0,
+    "unit": "L",
+    "unit_price": 31.0,
+    "total": 6665.0
+   },
+   {
+    "ref": "",
+    "description": "DISQUE DE BOIS 230",
+    "qty": 13.0,
+    "unit": "Unité",
+    "unit_price": 150.0,
+    "total": 1950.0
+   },
+   {
+    "ref": "",
+    "description": "BOMBE ROUGE",
+    "qty": 24.0,
+    "unit": "Unité",
+    "unit_price": 20.0,
+    "total": 480.0
+   },
+   {
+    "ref": "",
+    "description": "BOMBE BLEU",
+    "qty": 24.0,
+    "unit": "Unité",
+    "unit_price": 20.0,
+    "total": 480.0
+   },
+   {
+    "ref": "",
+    "description": "MASQUE",
+    "qty": 20.0,
+    "unit": "Unité",
+    "unit_price": 12.0,
+    "total": 240.0
+   },
+   {
+    "ref": "",
+    "description": "GANTS",
+    "qty": 12.0,
+    "unit": "Unité",
+    "unit_price": 14.0,
+    "total": 168.0
+   },
+   {
+    "ref": "",
+    "description": "LUNETTE PROTECTION",
+    "qty": 20.0,
+    "unit": "Unité",
+    "unit_price": 15.0,
+    "total": 300.0
+   },
+   {
+    "ref": "",
+    "description": "BROSSE",
+    "qty": 20.0,
+    "unit": "PAQ",
+    "unit_price": 90.0,
+    "total": 1800.0
+   },
+   {
+    "ref": "",
+    "description": "RIVET 5MM",
+    "qty": 5.0,
+    "unit": "PAQ",
+    "unit_price": 70.0,
+    "total": 350.0
+   },
+   {
+    "ref": "",
+    "description": "RIVET 4MM",
+    "qty": 5.0,
+    "unit": "PAQ",
+    "unit_price": 40.0,
+    "total": 200.0
+   },
+   {
+    "ref": "",
+    "description": "SCOTCHE PAPIER",
+    "qty": 10.0,
+    "unit": "RLX",
+    "unit_price": 12.0,
+    "total": 120.0
+   },
+   {
+    "ref": "",
+    "description": "PISTOLET A PEINTURE",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 1.0,
+    "total": 1.0
+   },
+   {
+    "ref": "",
+    "description": "LITRE DILUANT",
+    "qty": 5.0,
+    "unit": "L",
+    "unit_price": 23.0,
+    "total": 115.0
+   },
+   {
+    "ref": "",
+    "description": "PEINTURE LAQUE",
+    "qty": 5.0,
+    "unit": "KG",
+    "unit_price": 38.0,
+    "total": 190.0
+   },
+   {
+    "ref": "",
+    "description": "CABLE SOUPLE 2X2,5",
+    "qty": 100.0,
+    "unit": "M",
+    "unit_price": 5.5,
+    "total": 550.0
+   },
+   {
+    "ref": "",
+    "description": "FICHE 2P+T",
+    "qty": 20.0,
+    "unit": "Unité",
+    "unit_price": 11.0,
+    "total": 220.0
+   },
+   {
+    "ref": "",
+    "description": "PINCE A RIVET",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 70.0,
+    "total": 70.0
+   },
+   {
+    "ref": "",
+    "description": "CORDEX A PEINTURE",
+    "qty": 10.0,
+    "unit": "Unité",
+    "unit_price": 20.0,
+    "total": 200.0
+   },
+   {
+    "ref": "",
+    "description": "PNEU BROUETTE",
+    "qty": 5.0,
+    "unit": "Unité",
+    "unit_price": 120.0,
+    "total": 600.0
+   },
+   {
+    "ref": "",
+    "description": "PELLE ACIER",
+    "qty": 24.0,
+    "unit": "Unité",
+    "unit_price": 40.33,
+    "total": 967.92
+   },
+   {
+    "ref": "",
+    "description": "MANCHE DE PELLE",
+    "qty": 25.0,
+    "unit": "Unité",
+    "unit_price": 10.5,
+    "total": 262.5
+   },
+   {
+    "ref": "",
+    "description": "SEAUX CAOUTCHOUC",
+    "qty": 20.0,
+    "unit": "Unité",
+    "unit_price": 40.0,
+    "total": 800.0
+   },
+   {
+    "ref": "",
+    "description": "BAGETTES SOUDURE 3,15",
+    "qty": 3.0,
+    "unit": "PAQ",
+    "unit_price": 110.0,
+    "total": 330.0
+   }
+  ],
+  "total_ht": 55921.02,
+  "tva_rate": 0.2,
+  "total_tva": 11184.204,
+  "total_ttc": 67105.224,
+  "net_a_payer": 55921.02
+ },
+ {
+  "file": "01-03 GALINA",
+  "number": "26FA01-03",
+  "date": "2026-01-26",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Installation et mise en service disjoncteur chauffe-eau électrique",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 700.0,
+    "total": 700.0
+   },
+   {
+    "ref": "",
+    "description": "Réparation problème disjonction électrique changement moteur",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 300.0,
+    "total": 300.0
+   },
+   {
+    "ref": "",
+    "description": "Réparation démarrage Ventilo bâtiment 9 changement contacteur",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 600.0,
+    "total": 600.0
+   }
+  ],
+  "total_ht": 1600.0,
+  "tva_rate": 0.2,
+  "total_tva": 320.0,
+  "total_ttc": 1920.0,
+  "net_a_payer": 1600.0
+ },
+ {
+  "file": "01-04 BATISPHERE",
+  "number": "26FA01-04",
+  "date": "2026-01-18",
+  "client": "BATISPHERE",
+  "lines": [
+   {
+    "ref": "",
+    "description": "RETUBE 16",
+    "qty": 200.0,
+    "unit": "M",
+    "unit_price": 7.5,
+    "total": 1500.0
+   },
+   {
+    "ref": "",
+    "description": "COUDE FEMELLE 16X1/2",
+    "qty": 3.0,
+    "unit": "Unité",
+    "unit_price": 15.0,
+    "total": 45.0
+   },
+   {
+    "ref": "",
+    "description": "COUDE EGALE 16",
+    "qty": 5.0,
+    "unit": "Unité",
+    "unit_price": 23.0,
+    "total": 115.0
+   },
+   {
+    "ref": "",
+    "description": "TE EGALE 16",
+    "qty": 5.0,
+    "unit": "Unité",
+    "unit_price": 30.0,
+    "total": 150.0
+   },
+   {
+    "ref": "",
+    "description": "TE FEMELLE 16X1/2",
+    "qty": 5.0,
+    "unit": "Unité",
+    "unit_price": 26.0,
+    "total": 130.0
+   },
+   {
+    "ref": "",
+    "description": "RACCORD EGALE 16",
+    "qty": 2.0,
+    "unit": "Unité",
+    "unit_price": 18.0,
+    "total": 36.0
+   },
+   {
+    "ref": "",
+    "description": "TEFLON GM",
+    "qty": 2.0,
+    "unit": "Unité",
+    "unit_price": 12.0,
+    "total": 24.0
+   },
+   {
+    "ref": "",
+    "description": "TOILETTE PLASTIQUE",
+    "qty": 3.0,
+    "unit": "Unité",
+    "unit_price": 30.0,
+    "total": 90.0
+   },
+   {
+    "ref": "",
+    "description": "SIPHON TOILETTE",
+    "qty": 3.0,
+    "unit": "Unité",
+    "unit_price": 15.0,
+    "total": 45.0
+   },
+   {
+    "ref": "",
+    "description": "TUBE PVC 110",
+    "qty": 9.0,
+    "unit": "M",
+    "unit_price": 21.0,
+    "total": 189.0
+   },
+   {
+    "ref": "",
+    "description": "ROBINET JARDIN",
+    "qty": 5.0,
+    "unit": "Unité",
+    "unit_price": 50.0,
+    "total": 250.0
+   },
+   {
+    "ref": "",
+    "description": "TUBE PVC 32",
+    "qty": 1500.0,
+    "unit": "M",
+    "unit_price": 6.0,
+    "total": 9000.0
+   },
+   {
+    "ref": "",
+    "description": "METRE TUYAU D'ARROSAGE 19",
+    "qty": 50.0,
+    "unit": "M",
+    "unit_price": 10.0,
+    "total": 500.0
+   },
+   {
+    "ref": "",
+    "description": "BALAI CONTONAIRE 50 AVEC MANCHE",
+    "qty": 60.0,
+    "unit": "Unité",
+    "unit_price": 75.0,
+    "total": 4500.0
+   },
+   {
+    "ref": "",
+    "description": "PISTOLET A EAU italy",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 79.0,
+    "total": 79.0
+   },
+   {
+    "ref": "",
+    "description": "FORET COBALT 5mm",
+    "qty": 50.0,
+    "unit": "Unité",
+    "unit_price": 13.0,
+    "total": 650.0
+   },
+   {
+    "ref": "",
+    "description": "POLYSTERENE 5CM",
+    "qty": 10.0,
+    "unit": "M3",
+    "unit_price": 308.33,
+    "total": 3083.2999999999997
+   },
+   {
+    "ref": "",
+    "description": "FILET NOIR",
+    "qty": 200.0,
+    "unit": "M",
+    "unit_price": 4.5,
+    "total": 900.0
+   }
+  ],
+  "total_ht": 21286.3,
+  "tva_rate": 0.2,
+  "total_tva": 4257.26,
+  "total_ttc": 25543.559999999998,
+  "net_a_payer": 21286.3
+ },
+ {
+  "file": "01-05 LUOZHAM 01",
+  "number": "26FA01-05",
+  "date": "2026-01-15",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "977.0",
+    "description": "BOIS 180X300",
+    "qty": 306.0,
+    "unit": "M",
+    "unit_price": 40.0,
+    "total": 12240.0
+   },
+   {
+    "ref": "977.0",
+    "description": "BOIS 180X400",
+    "qty": 408.0,
+    "unit": "M",
+    "unit_price": 40.0,
+    "total": 16320.0
+   },
+   {
+    "ref": "2.0",
+    "description": "SEPARATIONN CARREAU 2",
+    "qty": 4.0,
+    "unit": "PAQ",
+    "unit_price": 120.0,
+    "total": 480.0
+   },
+   {
+    "ref": "2.0",
+    "description": "MEULEUSE BOSCH 2200",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 1200.0,
+    "total": 1200.0
+   },
+   {
+    "ref": "2.0",
+    "description": "TUYAU D'ARROSAGE",
+    "qty": 100.0,
+    "unit": "M",
+    "unit_price": 10.0,
+    "total": 1000.0
+   },
+   {
+    "ref": "3.0",
+    "description": "TUBE PVC ASSINISSEMENT DP  DN200",
+    "qty": 60.0,
+    "unit": "M",
+    "unit_price": 79.0,
+    "total": 4740.0
+   },
+   {
+    "ref": "3.0",
+    "description": "KG FIL RECUI",
+    "qty": 150.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 2025.0
+   }
+  ],
+  "total_ht": 38005.0,
+  "tva_rate": 0.2,
+  "total_tva": 7601.0,
+  "total_ttc": 45606.0,
+  "net_a_payer": 38005.0
+ },
+ {
+  "file": "01-06 LUOZHAM",
+  "number": "26FA01-06",
+  "date": "2026-01-31",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "5.0",
+    "description": "FER TOR 08",
+    "qty": 4050.0,
+    "unit": "KG",
+    "unit_price": 8.75,
+    "total": 35437.5
+   },
+   {
+    "ref": "4.0",
+    "description": "CIMENT CPJ 45",
+    "qty": 200.0,
+    "unit": "SAC",
+    "unit_price": 81.0,
+    "total": 16200.0
+   },
+   {
+    "ref": "8.0",
+    "description": "POLYANE 2eme",
+    "qty": 89.3,
+    "unit": "kg",
+    "unit_price": 18.0,
+    "total": 1607.3999999999999
+   },
+   {
+    "ref": "8.0",
+    "description": "FILLET NOIR",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 790.0,
+    "total": 790.0
+   },
+   {
+    "ref": "8.0",
+    "description": "POINTE 06",
+    "qty": 50.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 650.0
+   },
+   {
+    "ref": "8.0",
+    "description": "POINTE 08",
+    "qty": 150.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 1950.0
+   },
+   {
+    "ref": "8.0",
+    "description": "MONOCOUCHE ISOLET 36",
+    "qty": 6.0,
+    "unit": "RLX",
+    "unit_price": 350.0,
+    "total": 2100.0
+   },
+   {
+    "ref": "9.0",
+    "description": "ENDUIT WEBER",
+    "qty": 18.0,
+    "unit": "SAC",
+    "unit_price": 65.0,
+    "total": 1170.0
+   },
+   {
+    "ref": "10.0",
+    "description": "BAGUETTE FIANCE 2,5",
+    "qty": 200.0,
+    "unit": "Unité",
+    "unit_price": 10.5,
+    "total": 2100.0
+   },
+   {
+    "ref": "10.0",
+    "description": "GRILLAGE PLASTIFIER",
+    "qty": 1.0,
+    "unit": "RLX",
+    "unit_price": 400.0,
+    "total": 400.0
+   },
+   {
+    "ref": "11.0",
+    "description": "POLYANE LASER 1er",
+    "qty": 85.2,
+    "unit": "kg",
+    "unit_price": 30.0,
+    "total": 2556.0
+   },
+   {
+    "ref": "12.0",
+    "description": "FIL RECUIT",
+    "qty": 250.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 3375.0
+   },
+   {
+    "ref": "12.0",
+    "description": "FILLET NOIR",
+    "qty": 2.0,
+    "unit": "RLX",
+    "unit_price": 790.0,
+    "total": 1580.0
+   },
+   {
+    "ref": "12.0",
+    "description": "BAGUETTE INOX 2,50M SPAIN",
+    "qty": 90.0,
+    "unit": "Unité",
+    "unit_price": 90.0,
+    "total": 8100.0
+   }
+  ],
+  "total_ht": 78015.9,
+  "tva_rate": 0.2,
+  "total_tva": 15603.18,
+  "total_ttc": 93619.07999999999,
+  "net_a_payer": 78015.9
+ },
+ {
+  "file": "01-07 KHABER BINAYATE",
+  "number": "26FA01-07",
+  "date": "2026-01-31",
+  "client": "KHABIR BINAYAT",
+  "lines": [
+   {
+    "ref": "975.0",
+    "description": "ECROUS ECHAFFODAGE AVEC RONDELLE",
+    "qty": 50.0,
+    "unit": "Unité",
+    "unit_price": 29.17,
+    "total": 1458.5
+   },
+   {
+    "ref": "6.0",
+    "description": "POINTE 08",
+    "qty": 250.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 3250.0
+   },
+   {
+    "ref": "6.0",
+    "description": "POINTE 10",
+    "qty": 250.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 3250.0
+   },
+   {
+    "ref": "6.0",
+    "description": "FIL RECUIT",
+    "qty": 250.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 3375.0
+   }
+  ],
+  "total_ht": 11333.5,
+  "tva_rate": 0.2,
+  "total_tva": 2266.7000000000003,
+  "total_ttc": 13600.2,
+  "net_a_payer": 11333.5
+ },
+ {
+  "file": "01-08  PERLA",
+  "number": "FA00001-08",
+  "date": "2026-01-31",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Fil recuit jp8",
+    "qty": 100.0,
+    "unit": "kg",
+    "unit_price": 11.5,
+    "total": 1150.0
+   }
+  ],
+  "total_ht": 1150.0,
+  "tva_rate": 0.2,
+  "total_tva": 230.0,
+  "total_ttc": 1380.0,
+  "net_a_payer": 1150.0
+ },
+ {
+  "file": "01-09  PERLA",
+  "number": "FA00001-09",
+  "date": "2026-01-31",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "GRAISSE 15K",
+    "qty": 2.0,
+    "unit": "Unité",
+    "unit_price": 400.0,
+    "total": 800.0
+   }
+  ],
+  "total_ht": 800.0,
+  "tva_rate": 0.2,
+  "total_tva": 160.0,
+  "total_ttc": 960.0,
+  "net_a_payer": 800.0
+ },
+ {
+  "file": "02-01 GALINA",
+  "number": "26FA02-01",
+  "date": "2026-02-09",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Désinstallation de l'encien installation électrique et installation",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 4000.0,
+    "total": 4000.0
+   }
+  ],
+  "total_ht": 4000.0,
+  "tva_rate": 0.2,
+  "total_tva": 800.0,
+  "total_ttc": 4800.0,
+  "net_a_payer": 4000.0
+ },
+ {
+  "file": "02-02 ORALIA",
+  "number": "26FA02-02",
+  "date": "2026-02-09",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Installation électrique pour extracteur d'air central de production",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 900.0,
+    "total": 900.0
+   }
+  ],
+  "total_ht": 900.0,
+  "tva_rate": 0.2,
+  "total_tva": 180.0,
+  "total_ttc": 1080.0,
+  "net_a_payer": 900.0
+ },
+ {
+  "file": "02-03 ORALIA",
+  "number": "26FA02-03",
+  "date": "2026-02-26",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Recablage coffret changement relais a broche, relais temporisé fein de course",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 1800.0,
+    "total": 1800.0
+   }
+  ],
+  "total_ht": 1800.0,
+  "tva_rate": 0.2,
+  "total_tva": 360.0,
+  "total_ttc": 2160.0,
+  "net_a_payer": 1800.0
+ },
+ {
+  "file": "02-04 GALINA",
+  "number": "26FA02-04",
+  "date": "2026-02-27",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Changement position ventilateur bâtiment 9",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 700.0,
+    "total": 700.0
+   }
+  ],
+  "total_ht": 700.0,
+  "tva_rate": 0.2,
+  "total_tva": 140.0,
+  "total_ttc": 840.0,
+  "net_a_payer": 700.0
+ },
+ {
+  "file": "02-05 PERLA",
+  "number": "FA00002-05",
+  "date": "2026-02-15",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Tube orange 21",
+    "qty": 250.0,
+    "unit": "metre",
+    "unit_price": 4.0,
+    "total": 1000.0
+   }
+  ],
+  "total_ht": 1000.0,
+  "tva_rate": 0.2,
+  "total_tva": 200.0,
+  "total_ttc": 1200.0,
+  "net_a_payer": 1000.0
+ },
+ {
+  "file": "02-06 PERLA",
+  "number": "FA00002-06",
+  "date": "2026-02-28",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Fil recuit",
+    "qty": 100.0,
+    "unit": "kg",
+    "unit_price": 12.0,
+    "total": 1200.0
+   },
+   {
+    "ref": "",
+    "description": "Pointe 10",
+    "qty": 50.0,
+    "unit": "kg",
+    "unit_price": 11.85,
+    "total": 592.5
+   }
+  ],
+  "total_ht": 1792.5,
+  "tva_rate": 0.2,
+  "total_tva": 358.5,
+  "total_ttc": 2151.0,
+  "net_a_payer": 1792.5
+ },
+ {
+  "file": "02-07LUOZHAM",
+  "number": "FA00002-07",
+  "date": "2026-02-28",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "13.0",
+    "description": "Baguette fiance 2,5",
+    "qty": 300.0,
+    "unit": "Unité",
+    "unit_price": 10.5,
+    "total": 3150.0
+   },
+   {
+    "ref": "14.0",
+    "description": "Polyanne  2eme choix",
+    "qty": 68.1,
+    "unit": "Kg",
+    "unit_price": 18.0,
+    "total": 1225.8
+   },
+   {
+    "ref": "16.0",
+    "description": "Sika",
+    "qty": 20.0,
+    "unit": "Kg",
+    "unit_price": 45.0,
+    "total": 900.0
+   },
+   {
+    "ref": "16.0",
+    "description": "Grillage galvanise",
+    "qty": 100.0,
+    "unit": "Metre",
+    "unit_price": 8.0,
+    "total": 800.0
+   },
+   {
+    "ref": "16.0",
+    "description": "Reglette alluminum 3M",
+    "qty": 6.0,
+    "unit": "Unité",
+    "unit_price": 195.0,
+    "total": 1170.0
+   },
+   {
+    "ref": "16.0",
+    "description": "Reglette alluminum 2M",
+    "qty": 3.0,
+    "unit": "Unité",
+    "unit_price": 130.0,
+    "total": 390.0
+   },
+   {
+    "ref": "17.0",
+    "description": "Baguette etanche",
+    "qty": 100.0,
+    "unit": "Unité",
+    "unit_price": 7.0,
+    "total": 700.0
+   },
+   {
+    "ref": "17.0",
+    "description": "Baguette fiance 2,5",
+    "qty": 200.0,
+    "unit": "Unité",
+    "unit_price": 10.5,
+    "total": 2100.0
+   },
+   {
+    "ref": "17.0",
+    "description": "Grillage tamis",
+    "qty": 25.0,
+    "unit": "Metre",
+    "unit_price": 19.5,
+    "total": 487.5
+   },
+   {
+    "ref": "18.0",
+    "description": "Baguette mosique noir 1er",
+    "qty": 24.0,
+    "unit": "Paq",
+    "unit_price": 99.0,
+    "total": 2376.0
+   },
+   {
+    "ref": "19.0",
+    "description": "pointe 10",
+    "qty": 100.0,
+    "unit": "Kg",
+    "unit_price": 13.0,
+    "total": 1300.0
+   }
+  ],
+  "total_ht": 14599.3,
+  "tva_rate": 0.2,
+  "total_tva": 2919.86,
+  "total_ttc": 17519.16,
+  "net_a_payer": 14599.3
+ },
+ {
+  "file": "03-02 ORALIA",
+  "number": "26FA03-02",
+  "date": "2026-03-16",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Cablage installation et mise en service du coffret pompe de Pui et pompe sur",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 2500.0,
+    "total": 2500.0
+   }
+  ],
+  "total_ht": 2500.0,
+  "tva_rate": 0.2,
+  "total_tva": 500.0,
+  "total_ttc": 3000.0,
+  "net_a_payer": 2500.0
+ },
+ {
+  "file": "03-03 PERLA",
+  "number": "FA00003-03",
+  "date": "2026-03-31",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "SIKA LATEX M",
+    "qty": 25.0,
+    "unit": "LITRE",
+    "unit_price": 63.0,
+    "total": 1575.0
+   }
+  ],
+  "total_ht": 1575.0,
+  "tva_rate": 0.2,
+  "total_tva": 315.0,
+  "total_ttc": 1890.0,
+  "net_a_payer": 1575.0
+ },
+ {
+  "file": "04-01 GALINA",
+  "number": "26FA04-01",
+  "date": "2026-04-09",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Installation et mise en service projecteur led",
+    "qty": 5.0,
+    "unit": "QTE",
+    "unit_price": 480.0,
+    "total": 2400.0
+   },
+   {
+    "ref": "",
+    "description": "Installation et mise en service hublot",
+    "qty": 5.0,
+    "unit": "QTE",
+    "unit_price": 0.0,
+    "total": 0.0
+   },
+   {
+    "ref": "",
+    "description": "Changement interrupteurs étanche",
+    "qty": 5.0,
+    "unit": "QTE",
+    "unit_price": 0.0,
+    "total": 0.0
+   },
+   {
+    "ref": "",
+    "description": "Installation et mise en service sérine d'entrée ferme",
+    "qty": 1.0,
+    "unit": "QTE",
+    "unit_price": 0.0,
+    "total": 0.0
+   },
+   {
+    "ref": "",
+    "description": "Installation et mise en service sérine retour du courant ONE",
+    "qty": 1.0,
+    "unit": "QTE",
+    "unit_price": 0.0,
+    "total": 0.0
+   }
+  ],
+  "total_ht": 2400.0,
+  "tva_rate": 0.2,
+  "total_tva": 480.0,
+  "total_ttc": 2880.0,
+  "net_a_payer": 2400.0
+ },
+ {
+  "file": "04-02 ORALIA",
+  "number": "26FA04-02",
+  "date": "2026-04-16",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Fournitures et pose de spot led réglable 24 W",
+    "qty": 32.0,
+    "unit": "Q",
+    "unit_price": 60.0,
+    "total": 1920.0
+   },
+   {
+    "ref": "",
+    "description": "Réparation câble alimentation coffret dépôt",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 500.0,
+    "total": 500.0
+   },
+   {
+    "ref": "",
+    "description": "éclairage magasin et couloir silos",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 400.0,
+    "total": 400.0
+   }
+  ],
+  "total_ht": 2820.0,
+  "tva_rate": 0.2,
+  "total_tva": 564.0,
+  "total_ttc": 3384.0,
+  "net_a_payer": 2820.0
+ },
+ {
+  "file": "04-03 LUOZHAM",
+  "number": "26FA04-03",
+  "date": "2026-04-08",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "21.0",
+    "description": "baguette fiance 2,5",
+    "qty": 50.0,
+    "unit": "Unité",
+    "unit_price": 10.5,
+    "total": 525.0
+   },
+   {
+    "ref": "21.0",
+    "description": "pierre elbaz",
+    "qty": 90.0,
+    "unit": "Unité",
+    "unit_price": 25.0,
+    "total": 2250.0
+   },
+   {
+    "ref": "23.0",
+    "description": "enduit 134",
+    "qty": 10.0,
+    "unit": "sac",
+    "unit_price": 129.0,
+    "total": 1290.0
+   },
+   {
+    "ref": "23.0",
+    "description": "baguette mosique noir 1er choix",
+    "qty": 20.0,
+    "unit": "paq",
+    "unit_price": 99.0,
+    "total": 1980.0
+   },
+   {
+    "ref": "23.0",
+    "description": "peinture itry plast",
+    "qty": 60.0,
+    "unit": "kg",
+    "unit_price": 14.4,
+    "total": 864.0
+   },
+   {
+    "ref": "23.0",
+    "description": "platre ghazala",
+    "qty": 80.0,
+    "unit": "kg",
+    "unit_price": 1.5,
+    "total": 120.0
+   },
+   {
+    "ref": "23.0",
+    "description": "taloche plaza",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 150.0,
+    "total": 150.0
+   },
+   {
+    "ref": "23.0",
+    "description": "corde bleu",
+    "qty": 6.0,
+    "unit": "rlx",
+    "unit_price": 16.0,
+    "total": 96.0
+   },
+   {
+    "ref": "23.0",
+    "description": "roulette 30metre",
+    "qty": 2.0,
+    "unit": "Unité",
+    "unit_price": 120.0,
+    "total": 240.0
+   }
+  ],
+  "total_ht": 7515.0,
+  "tva_rate": 0.2,
+  "total_tva": 1503.0,
+  "total_ttc": 9018.0,
+  "net_a_payer": 7515.0
+ },
+ {
+  "file": "04-04 LUOZHAM",
+  "number": "26FA04-04",
+  "date": "2026-04-30",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "24.0",
+    "description": "dimatit gris",
+    "qty": 36.0,
+    "unit": "m",
+    "unit_price": 85.0,
+    "total": 3060.0
+   },
+   {
+    "ref": "24.0",
+    "description": "zang",
+    "qty": 36.0,
+    "unit": "m",
+    "unit_price": 66.0,
+    "total": 2376.0
+   },
+   {
+    "ref": "24.0",
+    "description": "polyanne laser 1er choix",
+    "qty": 64.2,
+    "unit": "kg",
+    "unit_price": 32.0,
+    "total": 2054.4
+   },
+   {
+    "ref": "24.0",
+    "description": "polyanne coulour",
+    "qty": 71.15,
+    "unit": "kg",
+    "unit_price": 24.0,
+    "total": 1707.6000000000001
+   },
+   {
+    "ref": "27.0",
+    "description": "serrejoint 1x30x8",
+    "qty": 50.0,
+    "unit": "Unité",
+    "unit_price": 32.0,
+    "total": 1600.0
+   },
+   {
+    "ref": "27.0",
+    "description": "balai avec manche",
+    "qty": 30.0,
+    "unit": "Unité",
+    "unit_price": 25.0,
+    "total": 750.0
+   },
+   {
+    "ref": "27.0",
+    "description": "manche de pelle",
+    "qty": 16.0,
+    "unit": "Unité",
+    "unit_price": 15.0,
+    "total": 240.0
+   },
+   {
+    "ref": "27.0",
+    "description": "manche de pioche",
+    "qty": 9.0,
+    "unit": "Unité",
+    "unit_price": 15.0,
+    "total": 135.0
+   },
+   {
+    "ref": "27.0",
+    "description": "dimatit gris",
+    "qty": 12.0,
+    "unit": "m",
+    "unit_price": 85.0,
+    "total": 1020.0
+   },
+   {
+    "ref": "27.0",
+    "description": "fil recuit",
+    "qty": 250.0,
+    "unit": "kg",
+    "unit_price": 13.5,
+    "total": 3375.0
+   }
+  ],
+  "total_ht": 16318.0,
+  "tva_rate": 0.2,
+  "total_tva": 3263.6000000000004,
+  "total_ttc": 19581.6,
+  "net_a_payer": 16318.0
+ },
+ {
+  "file": "04-05 KHABIR BINAYAT1",
+  "number": "26FA04-05",
+  "date": "2026-04-24",
+  "client": "KHABIR BINAYAT",
+  "lines": [
+   {
+    "ref": "26.0",
+    "description": "Fil d'attache",
+    "qty": 500.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 6750.0
+   },
+   {
+    "ref": "26.0",
+    "description": "Pointe 08",
+    "qty": 500.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 6500.0
+   },
+   {
+    "ref": "26.0",
+    "description": "Pointe 06",
+    "qty": 100.0,
+    "unit": "Unité",
+    "unit_price": 13.0,
+    "total": 1300.0
+   }
+  ],
+  "total_ht": 14550.0,
+  "tva_rate": 0.2,
+  "total_tva": 2910.0,
+  "total_ttc": 17460.0,
+  "net_a_payer": 14550.0
+ },
+ {
+  "file": "04-06 SORIFATRA",
+  "number": "26FA04-06",
+  "date": "2026-04-16",
+  "client": "SORIFATRA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "GEOTEXTILE 300 G",
+    "qty": 400.0,
+    "unit": "Unité",
+    "unit_price": 14.16,
+    "total": 5664.0
+   }
+  ],
+  "total_ht": 5664.0,
+  "tva_rate": 0.2,
+  "total_tva": 1132.8,
+  "total_ttc": 6796.8,
+  "net_a_payer": 5664.0
+ },
+ {
+  "file": "05-01 GALINA",
+  "number": "26FA05-01",
+  "date": "2026-05-11",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation démarrage de ventilateur bâtiment 1",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 4500.0,
+    "total": 4500.0
+   },
+   {
+    "ref": "",
+    "description": "Installation cablage et mise en service horloge pour ventilateur",
+    "qty": 10.0,
+    "unit": "Unité",
+    "unit_price": 0.0,
+    "total": 0.0
+   },
+   {
+    "ref": "",
+    "description": "Installation câblage et mise en service de projecteur led 200W",
+    "qty": 4.0,
+    "unit": "Unité",
+    "unit_price": 0.0,
+    "total": 0.0
+   }
+  ],
+  "total_ht": 4500.0,
+  "tva_rate": 0.2,
+  "total_tva": 900.0,
+  "total_ttc": 5400.0,
+  "net_a_payer": 4500.0
+ },
+ {
+  "file": "05-02 GALINA",
+  "number": "26FA05-02",
+  "date": "2026-05-11",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "MOTO-REDUCTEUR COIXIAL CB3331 R-42 PUISSANCE",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 3916.67,
+    "total": 3916.67
+   }
+  ],
+  "total_ht": 3916.67,
+  "tva_rate": 0.2,
+  "total_tva": 783.3340000000001,
+  "total_ttc": 4700.004,
+  "net_a_payer": 3916.67
+ },
+ {
+  "file": "05-03 MS CONDITIONNER",
+  "number": "26FA05-03",
+  "date": "2026-05-15",
+  "client": "MS CONDITIONNER",
+  "lines": [
+   {
+    "ref": "",
+    "description": "TERMO COUPLE",
+    "qty": 4.0,
+    "unit": "Unité",
+    "unit_price": 70.0,
+    "total": 280.0
+   },
+   {
+    "ref": "",
+    "description": "VALLEUSE",
+    "qty": 4.0,
+    "unit": "Unité",
+    "unit_price": 80.0,
+    "total": 320.0
+   },
+   {
+    "ref": "",
+    "description": "BOBIM GAZ",
+    "qty": 4.0,
+    "unit": "Unité",
+    "unit_price": 70.0,
+    "total": 280.0
+   },
+   {
+    "ref": "",
+    "description": "MINUZIT FOUR",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 1500.0,
+    "total": 1500.0
+   },
+   {
+    "ref": "",
+    "description": "ROBINET",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 700.0,
+    "total": 700.0
+   }
+  ],
+  "total_ht": 3080.0,
+  "tva_rate": 0.2,
+  "total_tva": 616.0,
+  "total_ttc": 3696.0,
+  "net_a_payer": 3080.0
+ },
+ {
+  "file": "05-04 MS CONDITIONNER",
+  "number": "26FA05-04",
+  "date": "2026-05-15",
+  "client": "MS CONDITIONNER",
+  "lines": [
+   {
+    "ref": "",
+    "description": "MAIN D'OUVRE",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 1800.0,
+    "total": 1800.0
+   }
+  ],
+  "total_ht": 1800.0,
+  "tva_rate": 0.2,
+  "total_tva": 360.0,
+  "total_ttc": 2160.0,
+  "net_a_payer": 1800.0
+ },
+ {
+  "file": "05-05 GALINA",
+  "number": "26FA05-05",
+  "date": "2026-05-21",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation défaut potentiomètre ventilateur bâtiment 3",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 1300.0,
+    "total": 1300.0
+   }
+  ],
+  "total_ht": 1300.0,
+  "tva_rate": 0.2,
+  "total_tva": 260.0,
+  "total_ttc": 1560.0,
+  "net_a_payer": 1300.0
+ },
+ {
+  "file": "05-06 GALINA",
+  "number": "26FA05-06",
+  "date": "2026-05-21",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation défaut démarrage moteur",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 600.0,
+    "total": 600.0
+   }
+  ],
+  "total_ht": 600.0,
+  "tva_rate": 0.2,
+  "total_tva": 120.0,
+  "total_ttc": 720.0,
+  "net_a_payer": 600.0
+ },
+ {
+  "file": "05-07 GALINA",
+  "number": "26FA05-07",
+  "date": "2026-05-21",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Accouplement diamètre 80mm",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 610.0,
+    "total": 610.0
+   }
+  ],
+  "total_ht": 610.0,
+  "tva_rate": 0.2,
+  "total_tva": 122.0,
+  "total_ttc": 732.0,
+  "net_a_payer": 610.0
+ },
+ {
+  "file": "05-08 GLOBAL TRADING",
+  "number": "26FA05-08",
+  "date": "2026-05-20",
+  "client": "GLOBAL TRADING",
+  "lines": [
+   {
+    "ref": "",
+    "description": "FIL RECUIT",
+    "qty": 25.0,
+    "unit": "KG",
+    "unit_price": 12.5,
+    "total": 312.5
+   }
+  ],
+  "total_ht": 312.5,
+  "tva_rate": 0.2,
+  "total_tva": 62.5,
+  "total_ttc": 375.0,
+  "net_a_payer": 312.5
+ },
+ {
+  "file": "05-09 PERLA",
+  "number": "26FA05-09",
+  "date": "2026-05-20",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "FIL RECUIT",
+    "qty": 25.0,
+    "unit": "KG",
+    "unit_price": 12.5,
+    "total": 312.5
+   }
+  ],
+  "total_ht": 312.5,
+  "tva_rate": 0.2,
+  "total_tva": 62.5,
+  "total_ttc": 375.0,
+  "net_a_payer": 312.5
+ },
+ {
+  "file": "05-10 LUOZHAM",
+  "number": "26FA05-10",
+  "date": "2026-05-31",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "29.0",
+    "description": "Pointe 08",
+    "qty": 50.0,
+    "unit": "kg",
+    "unit_price": 13.5,
+    "total": 675.0
+   },
+   {
+    "ref": "29.0",
+    "description": "tube DP assinissement 200",
+    "qty": 72.0,
+    "unit": "m",
+    "unit_price": 99.0,
+    "total": 7128.0
+   },
+   {
+    "ref": "29.0",
+    "description": "tuyau d'arrosage 1er choix",
+    "qty": 100.0,
+    "unit": "m",
+    "unit_price": 15.0,
+    "total": 1500.0
+   },
+   {
+    "ref": "30.0",
+    "description": "polyanne couleur",
+    "qty": 259.0,
+    "unit": "kg",
+    "unit_price": 24.0,
+    "total": 6216.0
+   }
+  ],
+  "total_ht": 15519.0,
+  "tva_rate": 0.2,
+  "total_tva": 3103.8,
+  "total_ttc": 18622.8,
+  "net_a_payer": 15519.0
+ },
+ {
+  "file": "06-01 MARJANE",
+  "number": "26FA06-01",
+  "date": "2026-06-01",
+  "client": "MARJANE",
+  "lines": [
+   {
+    "ref": "",
+    "description": "nettoyage inclus le debarrassage dechet en camion et produit de nettoyage",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 12500.0,
+    "total": 12500.0
+   }
+  ],
+  "total_ht": 12500.0,
+  "tva_rate": 0.2,
+  "total_tva": 2500.0,
+  "total_ttc": 15000.0,
+  "net_a_payer": 12500.0
+ },
+ {
+  "file": "06-02 GALINA",
+  "number": "26FA06-02",
+  "date": "2026-06-11",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation marche ventilateur murale bâtiment 6(G1)",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 600.0,
+    "total": 600.0
+   },
+   {
+    "ref": "",
+    "description": "Réparation défaut pompe Eqoulinne bâtiment 3",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 900.0,
+    "total": 900.0
+   }
+  ],
+  "total_ht": 1500.0,
+  "tva_rate": 0.2,
+  "total_tva": 300.0,
+  "total_ttc": 1800.0,
+  "net_a_payer": 1500.0
+ },
+ {
+  "file": "06-03 GALINA",
+  "number": "26FA06-03",
+  "date": "2026-06-15",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "motoreducteur coixial P412 R1/6,42-1,5KW 1500TR",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 4583.34,
+    "total": 4583.34
+   }
+  ],
+  "total_ht": 4583.34,
+  "tva_rate": 0.2,
+  "total_tva": 916.6680000000001,
+  "total_ttc": 5500.008,
+  "net_a_payer": 4583.34
+ },
+ {
+  "file": "06-04 KHABIR BINAYAT1",
+  "number": "bis26FA06-04",
+  "date": "2026-06-23",
+  "client": "KHABIR BINAYAT",
+  "lines": [
+   {
+    "ref": "33.0",
+    "description": "Fil d'attache",
+    "qty": 300.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 4050.0
+   },
+   {
+    "ref": "33.0",
+    "description": "Pointe 08",
+    "qty": 300.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 3900.0
+   }
+  ],
+  "total_ht": 7950.0,
+  "tva_rate": 0.2,
+  "total_tva": 1590.0,
+  "total_ttc": 9540.0,
+  "net_a_payer": 7950.0
+ },
+ {
+  "file": "06-04 PERLA",
+  "number": "26FA06-04",
+  "date": "2026-06-12",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Fil d'attach",
+    "qty": 50.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 650.0
+   }
+  ],
+  "total_ht": 650.0,
+  "tva_rate": 0.2,
+  "total_tva": 130.0,
+  "total_ttc": 780.0,
+  "net_a_payer": 650.0
+ },
+ {
+  "file": "06-05 PERLA",
+  "number": "26FA06-05",
+  "date": "2026-06-29",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Boulon th 16x80 complet",
+    "qty": 150.0,
+    "unit": "Unité",
+    "unit_price": 5.5,
+    "total": 825.0
+   }
+  ],
+  "total_ht": 825.0,
+  "tva_rate": 0.2,
+  "total_tva": 165.0,
+  "total_ttc": 990.0,
+  "net_a_payer": 825.0
+ },
+ {
+  "file": "06-06  PERLA",
+  "number": "26FA06-06",
+  "date": "2026-06-30",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Tube orange 21",
+    "qty": 100.0,
+    "unit": "M",
+    "unit_price": 4.0,
+    "total": 400.0
+   },
+   {
+    "ref": "",
+    "description": "Seau Graisse  15",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 400.0,
+    "total": 400.0
+   }
+  ],
+  "total_ht": 800.0,
+  "tva_rate": 0.2,
+  "total_tva": 160.0,
+  "total_ttc": 960.0,
+  "net_a_payer": 800.0
+ },
+ {
+  "file": "06-07 LUOZHAM",
+  "number": "26FA06-07",
+  "date": "2026-06-30",
+  "client": "LUOZHAM",
+  "lines": [
+   {
+    "ref": "31.0",
+    "description": "Pointe   08",
+    "qty": 75.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 1012.5
+   },
+   {
+    "ref": "32.0",
+    "description": "Tube pvc Assinissement DP  DN200",
+    "qty": 72.0,
+    "unit": "M",
+    "unit_price": 99.0,
+    "total": 7128.0
+   },
+   {
+    "ref": "34.0",
+    "description": "Papier collant gm",
+    "qty": 2.0,
+    "unit": "Rlx",
+    "unit_price": 15.0,
+    "total": 30.0
+   },
+   {
+    "ref": "34.0",
+    "description": "papier verre  100",
+    "qty": 15.0,
+    "unit": "M",
+    "unit_price": 8.0,
+    "total": 120.0
+   },
+   {
+    "ref": "34.0",
+    "description": "peinture itry  rose chtouka",
+    "qty": 300.0,
+    "unit": "KG",
+    "unit_price": 15.0,
+    "total": 4500.0
+   },
+   {
+    "ref": "34.0",
+    "description": "peinture itry  plast",
+    "qty": 30.0,
+    "unit": "KG",
+    "unit_price": 14.0,
+    "total": 420.0
+   },
+   {
+    "ref": "34.0",
+    "description": "peinture MAT",
+    "qty": 30.0,
+    "unit": "KG",
+    "unit_price": 28.0,
+    "total": 840.0
+   },
+   {
+    "ref": "34.0",
+    "description": "Teinte eau",
+    "qty": 90.0,
+    "unit": "Unité",
+    "unit_price": 13.0,
+    "total": 1170.0
+   },
+   {
+    "ref": "34.0",
+    "description": "Teinte huile",
+    "qty": 10.0,
+    "unit": "Unité",
+    "unit_price": 13.0,
+    "total": 130.0
+   },
+   {
+    "ref": "35.0",
+    "description": "essance atlas",
+    "qty": 15.0,
+    "unit": "L",
+    "unit_price": 26.0,
+    "total": 390.0
+   },
+   {
+    "ref": "35.0",
+    "description": "peinture itry  plast",
+    "qty": 300.0,
+    "unit": "KG",
+    "unit_price": 14.0,
+    "total": 4200.0
+   },
+   {
+    "ref": "35.0",
+    "description": "Pointe   08",
+    "qty": 300.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 4050.0
+   },
+   {
+    "ref": "35.0",
+    "description": "pointe   06",
+    "qty": 50.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 675.0
+   },
+   {
+    "ref": "35.0",
+    "description": "fil recuit",
+    "qty": 250.0,
+    "unit": "KG",
+    "unit_price": 13.5,
+    "total": 3375.0
+   },
+   {
+    "ref": "35.0",
+    "description": "disque 230x1,9",
+    "qty": 50.0,
+    "unit": "Unité",
+    "unit_price": 12.0,
+    "total": 600.0
+   },
+   {
+    "ref": "36.0",
+    "description": "baguette mosique noir 1er choix",
+    "qty": 50.0,
+    "unit": "Unité",
+    "unit_price": 99.0,
+    "total": 4950.0
+   }
+  ],
+  "total_ht": 33590.5,
+  "tva_rate": 0.2,
+  "total_tva": 6718.1,
+  "total_ttc": 40308.6,
+  "net_a_payer": 33590.5
+ },
+ {
+  "file": "07-01GALINA",
+  "number": "26FA07-01",
+  "date": "2026-07-10",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Installation câblage et mise en service flotteur démarrage pompe puis",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 500.0,
+    "total": 500.0
+   },
+   {
+    "ref": "",
+    "description": "Rectification réglage d'horloge de ventilateur",
+    "qty": 4.0,
+    "unit": "",
+    "unit_price": 100.0,
+    "total": 400.0
+   },
+   {
+    "ref": "",
+    "description": "Installation prise électrique",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 100.0,
+    "total": 100.0
+   },
+   {
+    "ref": "",
+    "description": "Rectification branchement et mise service de ventilateur",
+    "qty": 2.0,
+    "unit": "",
+    "unit_price": 500.0,
+    "total": 1000.0
+   },
+   {
+    "ref": "",
+    "description": "Installation de flotteur pour démarrage automatique de pompe siterne eau de poussin",
+    "qty": 4.0,
+    "unit": "",
+    "unit_price": 400.0,
+    "total": 1600.0
+   }
+  ],
+  "total_ht": 3600.0,
+  "tva_rate": 0.2,
+  "total_tva": 720.0,
+  "total_ttc": 4320.0,
+  "net_a_payer": 3600.0
+ },
+ {
+  "file": "07-02 ORALIA",
+  "number": "26FA07-02",
+  "date": "2026-07-10",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation démarrage pompe equolinne",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 400.0,
+    "total": 400.0
+   },
+   {
+    "ref": "",
+    "description": "Réparation défaut commande",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 500.0,
+    "total": 500.0
+   },
+   {
+    "ref": "",
+    "description": "Réparation défaut marche central",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 400.0,
+    "total": 400.0
+   }
+  ],
+  "total_ht": 1300.0,
+  "tva_rate": 0.2,
+  "total_tva": 260.0,
+  "total_ttc": 1560.0,
+  "net_a_payer": 1300.0
+ },
+ {
+  "file": "07-03GALINA",
+  "number": "26FA07-03",
+  "date": "2026-07-25",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Vérifications de démarrage groupe électrogène.\nInstallation de sérine retour réseau ONE \nDébranchement moteur ventilateur pour réparation bâtiment 2\nChangement Sens ventilateur bâtiment 8",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 1250.0,
+    "total": 1250.0
+   }
+  ],
+  "total_ht": 1250.0,
+  "tva_rate": 0.2,
+  "total_tva": 250.0,
+  "total_ttc": 1500.0,
+  "net_a_payer": 1250.0
+ },
+ {
+  "file": "07-04GALINA",
+  "number": "26FA07-04",
+  "date": "2026-07-31",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Changement de Sens de rotation ventilateur bâtiments 3-4-5-6-7-8 et 9\nRéparation démarrage moteur de chaîne produit Bâtiment 7",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 1500.0,
+    "total": 1500.0
+   }
+  ],
+  "total_ht": 1500.0,
+  "tva_rate": 0.2,
+  "total_tva": 300.0,
+  "total_ttc": 1800.0,
+  "net_a_payer": 1500.0
+ },
+ {
+  "file": "07-05GALINA",
+  "number": "26FA07-05",
+  "date": "2026-07-31",
+  "client": "GALINA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation pompe eqoulinne bâtiment pour rebobinage et mise en service \nFerme Belfaa",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 1250.0,
+    "total": 1250.0
+   }
+  ],
+  "total_ht": 1250.0,
+  "tva_rate": 0.2,
+  "total_tva": 250.0,
+  "total_ttc": 1500.0,
+  "net_a_payer": 1250.0
+ },
+ {
+  "file": "07-06 SORIFATRA",
+  "number": "26FA07-06",
+  "date": "2026-07-25",
+  "client": "SORIFATRA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "GEOTEXTILE 150 G",
+    "qty": 400.0,
+    "unit": "m",
+    "unit_price": 8.5,
+    "total": 3400.0
+   },
+   {
+    "ref": "",
+    "description": "GEOTEXTILE 150 G",
+    "qty": 600.0,
+    "unit": "m",
+    "unit_price": 9.0,
+    "total": 5400.0
+   }
+  ],
+  "total_ht": 8800.0,
+  "tva_rate": 0.2,
+  "total_tva": 1760.0,
+  "total_ttc": 10560.0,
+  "net_a_payer": 8800.0
+ },
+ {
+  "file": "07-07 ORALIA",
+  "number": "26FA07-07",
+  "date": "2026-08-05",
+  "client": "ORALIA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Réparation démarrage moteur vis silo changement contacteur",
+    "qty": 1.0,
+    "unit": "ens",
+    "unit_price": 600.0,
+    "total": 600.0
+   }
+  ],
+  "total_ht": 600.0,
+  "tva_rate": 0.2,
+  "total_tva": 120.0,
+  "total_ttc": 720.0,
+  "net_a_payer": 600.0
+ },
+ {
+  "file": "07-08 KHABIR BINAYAT1",
+  "number": "26FA07-08",
+  "date": "2026-07-15",
+  "client": "KHABIR BINAYAT",
+  "lines": [
+   {
+    "ref": "40.0",
+    "description": "feuille polystrene 4cm",
+    "qty": 200.0,
+    "unit": "Unité",
+    "unit_price": 7.5,
+    "total": 1500.0
+   },
+   {
+    "ref": "41.0",
+    "description": "fil recuit",
+    "qty": 500.0,
+    "unit": "kg",
+    "unit_price": 13.5,
+    "total": 6750.0
+   },
+   {
+    "ref": "41.0",
+    "description": "pointe 6",
+    "qty": 100.0,
+    "unit": "kg",
+    "unit_price": 13.0,
+    "total": 1300.0
+   },
+   {
+    "ref": "41.0",
+    "description": "pointe 8",
+    "qty": 100.0,
+    "unit": "kg",
+    "unit_price": 13.0,
+    "total": 1300.0
+   }
+  ],
+  "total_ht": 10850.0,
+  "tva_rate": 0.2,
+  "total_tva": 2170.0,
+  "total_ttc": 13020.0,
+  "net_a_payer": 10850.0
+ },
+ {
+  "file": "07-09 PERLA",
+  "number": "26FA07-09",
+  "date": "2026-07-15",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Boulons",
+    "qty": 40.0,
+    "unit": "Unité",
+    "unit_price": 5.5,
+    "total": 220.0
+   },
+   {
+    "ref": "",
+    "description": "Rateau",
+    "qty": 2.0,
+    "unit": "Unité",
+    "unit_price": 120.0,
+    "total": 240.0
+   },
+   {
+    "ref": "",
+    "description": "Pelle avec manche",
+    "qty": 2.0,
+    "unit": "Unité",
+    "unit_price": 48.0,
+    "total": 96.0
+   }
+  ],
+  "total_ht": 556.0,
+  "tva_rate": 0.2,
+  "total_tva": 111.2,
+  "total_ttc": 667.2,
+  "net_a_payer": 556.0
+ },
+ {
+  "file": "07-10 PERLA",
+  "number": "26FA07-10",
+  "date": "2026-07-23",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Bidon graisse",
+    "qty": 1.0,
+    "unit": "Unité",
+    "unit_price": 400.0,
+    "total": 400.0
+   }
+  ],
+  "total_ht": 400.0,
+  "tva_rate": 0.2,
+  "total_tva": 80.0,
+  "total_ttc": 480.0,
+  "net_a_payer": 400.0
+ },
+ {
+  "file": "07-11 PERLA",
+  "number": "26FA07-11",
+  "date": "2026-07-24",
+  "client": "PERLA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Fil d'attach",
+    "qty": 25.0,
+    "unit": "KG",
+    "unit_price": 13.0,
+    "total": 325.0
+   },
+   {
+    "ref": "",
+    "description": "Ecrous Papillon",
+    "qty": 100.0,
+    "unit": "",
+    "unit_price": 29.1666666666,
+    "total": 2916.66666666
+   }
+  ],
+  "total_ht": 3241.66666666,
+  "tva_rate": 0.2,
+  "total_tva": 648.333333332,
+  "total_ttc": 3889.999999992,
+  "net_a_payer": 3241.66666666
+ },
+ {
+  "file": "07-12 CLINIQUE TILILA",
+  "number": "26FA07-12",
+  "date": "2026-08-05",
+  "client": "CLINIQUE TILILA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Débouchage de bionderie",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 800.0,
+    "total": 800.0
+   },
+   {
+    "ref": "",
+    "description": "Débouchage et nettoyage de regard sous sol",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 1500.0,
+    "total": 1500.0
+   },
+   {
+    "ref": "",
+    "description": "Débouchage et Nettoyage de regard de l'ancien clinique",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 1500.0,
+    "total": 1500.0
+   }
+  ],
+  "total_ht": 3800.0,
+  "tva_rate": 0.2,
+  "total_tva": 760.0,
+  "total_ttc": 4560.0,
+  "net_a_payer": 3800.0
+ },
+ {
+  "file": "clinique tilila",
+  "number": "26FA-CLINIQUETI",
+  "date": "2026-08-05",
+  "client": "CLINIQUE TILILA",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Débouchage de bionderie",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 0.0,
+    "total": 0.0
+   },
+   {
+    "ref": "",
+    "description": "Débouchage et nettoyage de regard sous sol",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 0.0,
+    "total": 0.0
+   },
+   {
+    "ref": "",
+    "description": "Débouchage et Nettoyage de regard de l'ancien clinique",
+    "qty": 1.0,
+    "unit": "",
+    "unit_price": 0.0,
+    "total": 0.0
+   }
+  ],
+  "total_ht": 0.0,
+  "tva_rate": 0.2,
+  "total_tva": 0.0,
+  "total_ttc": 0.0,
+  "net_a_payer": 0.0
+ },
+ {
+  "file": "03-01 MATTIVI (pdf)",
+  "number": "26FA03-01",
+  "date": "2026-03-06",
+  "client": "MATTIVI MAROC",
+  "client_ice": "003588044000010",
+  "lines": [
+   {
+    "ref": "",
+    "description": "Installation dalakit (matériel / pose / main d'oeuvre)",
+    "qty": 1.0,
+    "unit": "ENS",
+    "unit_price": 7500.0,
+    "total": 7500.0
+   }
+  ],
+  "total_ht": 7500.0,
+  "tva_rate": 0.2,
+  "total_tva": 1500.0,
+  "total_ttc": 9000.0,
+  "net_a_payer": 9000.0
+ }
+]
